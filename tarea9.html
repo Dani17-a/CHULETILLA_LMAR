@@ -1,0 +1,208 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libros recomendados para leer en cualquier momento</title>
+    <style>
+        body {
+            margin: 0;
+            background: #e9e9e9;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #111;
+        }
+
+        .pagina {
+            width: 90%;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 18px 0 30px;
+        }
+
+        h1 {
+            margin: 0 0 18px;
+            font-size: 54px;
+            line-height: 1.1;
+            font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif;
+            color: #111;
+            font-weight: 400;
+        }
+
+        .miniaturas {
+            display: flex;
+            align-items: flex-end;
+            gap: 16px;
+            margin: 0 0 22px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .miniatura {
+            position: relative;
+            display: block;
+            width: 180px;
+            text-decoration: none;
+            color: #111;
+        }
+
+        .miniatura img {
+            display: block;
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            background: #fff;
+            border: 1px solid #777;
+            box-shadow: 0 0 0 1px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease;
+        }
+
+        .miniatura:hover img {
+            transform: scale(1.03);
+        }
+
+        .miniatura .etiqueta {
+            position: absolute;
+            left: 50%;
+            bottom: 8px;
+            transform: translateX(-50%);
+            display: block;
+            width: 80%;
+            padding: 6px 8px;
+            text-align: center;
+            font-size: 13px;
+            line-height: 1.3;
+            color: #fff;
+            background: rgba(0,0,0,0.66);
+            opacity: 0;
+            transition: opacity 0.2s ease;
+        }
+
+        .miniatura:hover .etiqueta {
+            opacity: 1;
+        }
+
+        .miniatura .etiqueta strong {
+            display: block;
+            font-weight: 700;
+            font-size: 16px;
+        }
+
+        .intro {
+            margin: 0 0 18px;
+            font-size: 17px;
+            line-height: 1.45;
+            color: #111;
+        }
+
+        article {
+            margin-top: 18px;
+        }
+
+        .titulo-libro {
+            margin: 0 0 6px;
+            font-size: 29px;
+            line-height: 1.2;
+            font-weight: 700;
+            color: #111;
+        }
+
+        .titulo-libro em {
+            font-style: normal;
+        }
+
+        .titulo-libro .flecha {
+            font-weight: 700;
+        }
+
+        .meta {
+            margin: 0 0 10px;
+            font-size: 17px;
+            color: #111;
+            font-style: italic;
+        }
+
+        .portada {
+            float: left;
+            width: 82px;
+            margin: 0 16px 10px 0;
+        }
+
+        .portada img {
+            display: block;
+            width: 82px;
+            height: 112px;
+            object-fit: cover;
+            border: 1px solid #8a8a8a;
+            background: #fff;
+        }
+
+        p {
+            margin: 0 0 10px;
+            font-size: 17px;
+            line-height: 1.6;
+            color: #111;
+        }
+
+        .clear {
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <div class="pagina">
+        <h1>Libros recomendados para leer en cualquier momento</h1>
+
+        <ul class="miniaturas">
+            <li class="miniatura">
+                <img src="imagenes/4321paul_auster.jpg" alt="Portada de 4 3 2 1 de Paul Auster">
+                <span class="etiqueta"><strong>Paul Auster</strong>4321</span>
+            </li>
+            <li class="miniatura">
+                <img src="imagenes/orgulloyprejuicio.jpg" alt="Portada de Orgullo y prejuicio de Jane Austen">
+                <span class="etiqueta"><strong>Jane Austen</strong>Orgullo y prejuicio</span>
+            </li>
+            <li class="miniatura">
+                <img src="imagenes/maus.jpg" alt="Portada de Maus: Relato de un superviviente de Art Spiegelman">
+                <span class="etiqueta"><strong>Art Spiegelman</strong>Maus</span>
+            </li>
+        </ul>
+
+        <p class="intro">Son títulos espléndidos de los que puedes disfrutar en las largas tardes de verano, entre trenes y aviones, disfrutando de un buen insomnio ... Nuestro mix de novelas actuales y clásicos atemporales.</p>
+
+        <article>
+            <h2 class="titulo-libro">4 3 2 1 <em>(2017)</em> <span class="flecha">&gt;&gt;</span> de Paul Auster</h2>
+            <p class="meta">2017 - Ed. Seix Barral</p>
+            <div class="portada">
+                <img src="imagenes/4321paul_auster.jpg" alt="Portada de 4 3 2 1 de Paul Auster">
+            </div>
+            <p>La obra de Auster da para todas las estaciones: elegiría La trilogía de Nueva York para la primavera, Sunset Park para el verano, Brooklyn Follies para el otoño...</p>
+            <p>Resérvate cualquier momento para 4 3 2 1, un clásico instantáneo. Porque en las casi mil páginas retoma las estructuras juguetonas de sus primeras novelas -en este caso contando la vida de una misma persona, que se parece mucho al propio Auster, con cuatro destinos diferentes- pero esta vez el fondo tiene más potencia que el artificio. Su tratado definitivo sobre la juventud, el amor y el arte.</p>
+        </article>
+
+        <div class="clear"></div>
+
+        <article>
+            <h2 class="titulo-libro">Orgullo y prejuicio <em>(1813)</em> <span class="flecha">&gt;&gt;</span> de Jane Austen</h2>
+            <p class="meta">2004 - Alianza Editorial</p>
+            <div class="portada">
+                <img src="imagenes/orgulloyprejuicio.jpg" alt="Portada de Orgullo y prejuicio de Jane Austen">
+            </div>
+            <p>Si piensas que es una novela para mujeres, pues es verdad, es maravillosa para mujeres. Exactamente igual de maravillosa que para hombres.</p>
+            <p>Con apenas 20 años, Austen se marcó uno de los retratos más vigorosos sobre el deseo y su contención, sobre el amor y su encaje social, sobre el honor y su imposible realización completa. Química pura, un millón de veces imitada e inimitable a la vez, que transcurre en la recurrente campiña londinense de principios del siglo XIX.</p>
+        </article>
+
+        <div class="clear"></div>
+
+        <article>
+            <h2 class="titulo-libro">Maus: Relato de un superviviente <em>(1991)</em> <span class="flecha">&gt;&gt;</span> de Art Spiegelman</h2>
+            <p class="meta">2012 - Random House</p>
+            <div class="portada">
+                <img src="imagenes/maus.jpg" alt="Portada de Maus: Relato de un superviviente de Art Spiegelman">
+            </div>
+            <p>La primera regla del club de la lucha es no hablar del club de la lucha.</p>
+            <p>Un puñado de jóvenes oficinistas, abrumados por el estrés y sus respectivas paranoias, quedan todos los fines de semana a pelearse entre sí a lo bestia. Una novela cáustica e hilarante con un final insospechado. Si te gustó la película, espera a que te leas la novela.</p>
+        </article>
+    </div>
+</body>
+</html>
+

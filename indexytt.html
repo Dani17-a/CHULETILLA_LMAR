@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Un recorrido interactivo por coches clásicos e históricos de todo el mundo.">
+    <title>Coches con historia</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="home">
+    <header class="hero">
+        <p class="eyebrow">Una colección para viajar en el tiempo</p>
+        <h1>Coches con historia</h1>
+        <p class="hero-copy">Bienvenido a un recorrido por los automóviles que cambiaron la carretera, marcaron una época o simplemente no pasaron desapercibidos.</p>
+        <a class="button-link" href="#indice">Explorar la colección <span aria-hidden="true">↓</span></a>
+    </header>
+
+    <main>
+        <section class="index-section" id="indice" aria-labelledby="index-title">
+            <div class="section-heading">
+                <p class="eyebrow">Elige tu ruta</p>
+                <h2 id="index-title">Índice de la colección</h2>
+                <p>Abre una colección para descubrir sus coches.</p>
+            </div>
+            <p class="search-status">6 colecciones disponibles</p>
+
+            <div class="category-grid" id="category-grid">
+                <a class="category-card category-early" href="primeros-coches.html" data-search="primeros coches origen historia pioneros">
+                    <span class="category-number">01 / ORÍGENES</span>
+                    <span class="category-title">Los primeros coches</span>
+                    <span class="category-description">De los inventos pioneros al automóvil popular.</span>
+                    <span class="card-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="category-card category-famous" href="coches-famosos.html" data-search="coches famosos populares iconicos conocidos">
+                    <span class="category-number">02 / ICONOS</span>
+                    <span class="category-title">Los más famosos</span>
+                    <span class="category-description">Modelos que todos reconocemos y recordamos.</span>
+                    <span class="card-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="category-card category-sport" href="deportivos.html" data-search="modelos deportivos velocidad carreras rendimiento">
+                    <span class="category-number">03 / ADRENALINA</span>
+                    <span class="category-title">Modelos deportivos</span>
+                    <span class="category-description">Diseño, velocidad y espíritu de competición.</span>
+                    <span class="card-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="category-card category-odd" href="coches-feos.html" data-search="coches feos raros extravagantes peculiares">
+                    <span class="category-number">04 / INOLVIDABLES</span>
+                    <span class="category-title">Los más peculiares</span>
+                    <span class="category-description">Diseños feos, horteras y polémicos que dividieron opiniones.</span>
+                    <span class="card-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="category-card category-famous" href="clasicos-europeos.html">
+                    <span class="category-number">05 / EUROPA</span>
+                    <span class="category-title">Clásicos europeos</span>
+                    <span class="category-description">Diseños y coches históricos del viejo continente.</span>
+                    <span class="card-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="category-card category-sport" href="clasicos-americanos.html">
+                    <span class="category-number">06 / AMÉRICA</span>
+                    <span class="category-title">Clásicos americanos</span>
+                    <span class="category-description">Muscle cars, deportivos y grandes modelos americanos.</span>
+                    <span class="card-arrow" aria-hidden="true">↗</span>
+                </a>
+            </div>
+            <p class="empty-state" id="category-empty" hidden>No hay temáticas que coincidan con tu búsqueda.</p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>Un homenaje a la historia del automóvil. Las fotografías se sirven desde Wikimedia Commons y Wikipedia.</p>
+    </footer>
+</body>
+</html>

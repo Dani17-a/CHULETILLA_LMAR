@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#1c2426"/><stop offset=".52" stop-color="#4c4c3d"/><stop offset="1" stop-color="#111715"/></linearGradient><radialGradient id="moon"><stop stop-color="#d6c482" stop-opacity=".6"/><stop offset="1" stop-color="#d6c482" stop-opacity="0"/></radialGradient></defs>
+  <path fill="url(#bg)" d="M0 0h1200v800H0z"/><circle cx="810" cy="256" r="300" fill="url(#moon)"/><circle cx="810" cy="256" r="138" fill="none" stroke="#e5d497" stroke-opacity=".55" stroke-width="3"/>
+  <path fill="#111715" d="M0 647 172 523l138 95 157-118 149 123 152-96 153 102 137-73 142 94v150H0z"/>
+  <path fill="#202520" d="M355 700q16-173 45-218l-44-102 48-72 111 2 48 75-48 98q48 86 54 217z"/>
+  <path fill="#101311" d="m384 402-85 105 22 20 103-91m109-38 117 78-14 24-132-64"/>
+  <path fill="#d4c282" d="m402 312 32-58 79 3 35 62-74 42z"/><path fill="none" stroke="#d7c785" stroke-width="4" d="M449 303h79m-37 64v133"/>
+  <path fill="#151a18" d="M784 700q7-112 28-153l-23-74 30-48 66 1 31 51-30 70q30 61 34 153z"/>
+  <path fill="#d9cb91" d="m799 443 4-59 45-29 42 31-3 58-43 22z"/>
+</svg>

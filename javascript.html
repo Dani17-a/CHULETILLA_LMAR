@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guía de JavaScript: variables, funciones, condiciones, arrays, DOM, eventos y formularios.">
+  <title>JavaScript | Chuleta web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="reference-page">
+  <header class="reference-header" id="top">
+    <a class="reference-brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>CHULETA WEB<small>HTML · CSS · JAVASCRIPT</small></span></a>
+    <nav class="reference-nav" aria-label="Guías de consulta">
+      <a href="index.html">HTML</a>
+      <a href="css.html">CSS</a>
+      <a href="javascript.html" aria-current="page">JavaScript</a>
+    </nav>
+  </header>
+  <main>
+    <section class="reference-hero">
+      <div class="reference-wrap">
+        <p class="eyebrow">03 / LÓGICA E INTERACTIVIDAD</p>
+        <h1>DA VIDA CON <em>JAVASCRIPT.</em></h1>
+        <p class="reference-intro">JavaScript permite responder a acciones, cambiar el contenido y trabajar con datos. Busca un concepto y prueba los ejemplos paso a paso.</p>
+        <form class="reference-search" role="search">
+          <label class="visually-hidden" for="topic-search">Buscar en la guía de JavaScript</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="topic-search" type="search" placeholder="Prueba: evento click, función, array, formulario..." autocomplete="off">
+          <button type="submit">BUSCAR</button>
+        </form>
+        <p class="search-hint">Prueba: <button type="button" class="search-suggestion" data-query="evento click">evento click</button>, <button type="button" class="search-suggestion" data-query="función">función</button>, <button type="button" class="search-suggestion" data-query="array">array</button>, <button type="button" class="search-suggestion" data-query="formulario">formulario</button>.</p>
+      </div>
+    </section>
+    <section class="reference-content reference-wrap" aria-labelledby="topics-title">
+      <div class="reference-section-heading">
+        <div>
+          <p class="eyebrow">SINTAXIS, DOM Y EVENTOS</p>
+          <h2 id="topics-title">GUÍA DE <em>JAVASCRIPT.</em></h2>
+        </div>
+        <p id="search-status" class="search-status" role="status" aria-live="polite">Mostrando todos los ejemplos.</p>
+      </div>
+      <div class="reference-grid" id="reference-grid">
+        <article class="reference-card" data-search="javascript js variable const let texto mensaje">
+          <span class="reference-tag">JAVASCRIPT · VARIABLES</span>
+          <h3>Guardar un valor</h3>
+          <p>Usa <code>const</code> si no reasignarás el valor y <code>let</code> si necesitas cambiarlo.</p>
+          <pre><code>const nombre = "Lucía";
+let visitas = 0;
+
+visitas = visitas + 1;
+console.log(nombre, visitas);</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="javascript js boton click evento addEventListener">
+          <span class="reference-tag">JAVASCRIPT · EVENTOS</span>
+          <h3>Reaccionar a un botón</h3>
+          <p>Escucha el evento <code>click</code> y ejecuta una acción cuando la persona pulsa el botón.</p>
+          <pre><code>const boton = document.querySelector("#saludar");
+
+boton.addEventListener("click", () =&gt; {
+  alert("¡Hola!");
+});</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="javascript if else condiciones operadores comparacion logicos">
+          <span class="reference-tag">JAVASCRIPT · CONDICIONES</span>
+          <h3>Tomar decisiones con if y else</h3>
+          <p>Una condición decide qué bloque ejecutar. Usa comparaciones estrictas como <code>===</code> para evitar conversiones inesperadas.</p>
+          <pre><code>const nota = 7;
+
+if (nota &gt;= 5) {
+  console.log("Aprobado");
+} else {
+  console.log("Hay que practicar");
+}</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="javascript funciones function parametro return flecha reutilizar">
+          <span class="reference-tag">JAVASCRIPT · FUNCIONES</span>
+          <h3>Reutilizar instrucciones</h3>
+          <p>Una función puede recibir parámetros y devolver un resultado con <code>return</code>.</p>
+          <pre><code>function sumar(a, b) {
+  return a + b;
+}
+
+const resultado = sumar(3, 4);
+console.log(resultado); // 7</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="javascript arrays arreglos lista push map filter forEach for bucle">
+          <span class="reference-tag">JAVASCRIPT · ARRAYS Y BUCLES</span>
+          <h3>Recorrer una colección</h3>
+          <p>Un array guarda varios valores ordenados. <code>forEach</code> ejecuta una acción por elemento; <code>map</code> crea una colección transformada.</p>
+          <pre><code>const frutas = ["pera", "manzana", "uva"];
+
+frutas.forEach((fruta) =&gt; {
+  console.log(fruta);
+});
+
+const mayusculas = frutas.map((fruta) =&gt;
+  fruta.toUpperCase()
+);</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="javascript objetos object propiedades clave valor">
+          <span class="reference-tag">JAVASCRIPT · OBJETOS</span>
+          <h3>Agrupar datos relacionados</h3>
+          <p>Un objeto guarda propiedades con nombre. Accede con punto o con corchetes cuando la clave es dinámica.</p>
+          <pre><code>const persona = {
+  nombre: "Ana",
+  edad: 20
+};
+
+console.log(persona.nombre);
+persona.edad = 21;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="javascript DOM querySelector textContent classList crear elemento html">
+          <span class="reference-tag">JAVASCRIPT · CAMBIAR LA PÁGINA</span>
+          <h3>Seleccionar y actualizar un elemento</h3>
+          <p><code>querySelector</code> devuelve el primer elemento que coincide. Usa <code>textContent</code> para texto sin interpretarlo como HTML.</p>
+          <pre><code>const titulo = document.querySelector("#titulo");
+titulo.textContent = "Nuevo título";
+titulo.classList.add("resaltado");
+
+const aviso = document.createElement("p");
+aviso.textContent = "Cambios guardados";
+document.querySelector("main").append(aviso);</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="javascript formulario submit preventDefault input value validar">
+          <span class="reference-tag">JAVASCRIPT · FORMULARIOS</span>
+          <h3>Leer un formulario sin recargar la página</h3>
+          <p>Escucha <code>submit</code> en el formulario. <code>preventDefault()</code> evita el envío tradicional si vas a procesarlo con JavaScript.</p>
+          <pre><code>const formulario = document.querySelector("#contacto");
+
+formulario.addEventListener("submit", (evento) =&gt; {
+  evento.preventDefault();
+  const datos = new FormData(formulario);
+  console.log(datos.get("correo"));
+});</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="javascript try catch error excepciones">
+          <span class="reference-tag">JAVASCRIPT · ERRORES</span>
+          <h3>Manejar una operación que puede fallar</h3>
+          <p>Usa <code>try/catch</code> alrededor de una operación que realmente puede producir una excepción y comunica el error claramente.</p>
+          <pre><code>try {
+  const datos = JSON.parse(textoRecibido);
+  console.log(datos);
+} catch (error) {
+  console.error("No se pudieron leer los datos", error);
+}</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="javascript tipos datos string number boolean null undefined bigint symbol typeof">
+          <span class="reference-tag">JAVASCRIPT · TIPOS DE DATOS</span>
+          <h3>Texto, números, booleanos y ausencia de valor</h3>
+          <p>JavaScript tiene tipos primitivos y objetos. <code>typeof</code> ayuda a inspeccionar valores, pero algunos casos requieren comprobaciones específicas.</p>
+          <pre><code>const texto = "Hola";         // string
+const cantidad = 12;          // number
+const activo = true;          // boolean
+const noDefinido = undefined;
+const vacio = null;
+
+console.log(typeof texto);    // "string"
+console.log(Number("12"));    // 12
+console.log(String(12));      // "12"</code></pre>
+          <p><code>null</code> representa ausencia intencional; <code>undefined</code>, un valor no asignado. <code>typeof null</code> es una peculiaridad histórica que devuelve <code>"object"</code>.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript operadores aritmeticos modulo incremento comparacion estricta === !== logicos && ||">
+          <span class="reference-tag">JAVASCRIPT · OPERADORES</span>
+          <h3>Calcular y comparar valores</h3>
+          <p>Las comparaciones producen <code>true</code> o <code>false</code>. Normalmente usa igualdad estricta para que no se conviertan tipos silenciosamente.</p>
+          <pre><code>const total = 10 + 3;
+const resto = 10 % 3;
+const esValido = total &gt;= 13;
+
+if (esValido &amp;&amp; resto === 1) {
+  console.log("Correcto");
+}
+
+const nombre = entrada || "Invitado";
+const etiqueta = valor ?? "Sin valor";</code></pre>
+          <p>Operadores frecuentes: <code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, <code>%</code>, <code>===</code>, <code>!==</code>, <code>&gt;</code>, <code>&lt;=</code>, <code>&amp;&amp;</code>, <code>||</code> y <code>??</code>. <code>||</code> usa el valor alternativo ante cualquier valor falsy; <code>??</code> solo ante <code>null</code> o <code>undefined</code>.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript switch case default break condiciones alternativas">
+          <span class="reference-tag">JAVASCRIPT · SWITCH</span>
+          <h3>Elegir entre varios casos</h3>
+          <p><code>switch</code> compara una expresión con varios valores. <code>break</code> evita continuar ejecutando el siguiente caso por accidente.</p>
+          <pre><code>const dia = "lunes";
+
+switch (dia) {
+  case "sábado":
+  case "domingo":
+    console.log("Fin de semana");
+    break;
+  case "lunes":
+    console.log("Inicio de semana");
+    break;
+  default:
+    console.log("Día laborable");
+}</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="javascript bucles for while do while for of break continue iterar">
+          <span class="reference-tag">JAVASCRIPT · BUCLES</span>
+          <h3>Repetir instrucciones</h3>
+          <p><code>for...of</code> recorre valores de un iterable, como un array. Un <code>for</code> clásico resulta útil cuando necesitas el índice.</p>
+          <pre><code>const colores = ["rojo", "verde", "azul"];
+
+for (const color of colores) {
+  console.log(color);
+}
+
+for (let i = 0; i &lt; colores.length; i++) {
+  console.log(i, colores[i]);
+}
+
+let intentos = 0;
+while (intentos &lt; 3) {
+  intentos++;
+}</code></pre>
+          <p><code>break</code> termina un bucle y <code>continue</code> salta a la siguiente iteración. Asegúrate de que un <code>while</code> pueda terminar.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript alcance scope bloque global local const let var">
+          <span class="reference-tag">JAVASCRIPT · ALCANCE DE VARIABLES</span>
+          <h3>Entender dónde existe una variable</h3>
+          <p><code>let</code> y <code>const</code> tienen alcance de bloque. Prefiérelos a <code>var</code>, cuyo alcance y comportamiento de elevación pueden confundir.</p>
+          <pre><code>const idioma = "es";
+
+if (true) {
+  const saludo = "Hola";
+  let visitas = 1;
+  console.log(saludo, visitas, idioma);
+}
+
+// saludo y visitas no existen aquí</code></pre>
+          <p><code>const</code> impide reasignar la variable, pero no congela automáticamente el contenido de un objeto o array.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript funciones flecha arrow parametros valor por defecto return">
+          <span class="reference-tag">JAVASCRIPT · FUNCIONES FLECHA</span>
+          <h3>Escribir funciones cortas y callbacks</h3>
+          <p>Las funciones flecha son útiles como callbacks y toman <code>this</code> del ámbito exterior. No sustituyen en todos los casos a las funciones tradicionales.</p>
+          <pre><code>const saludar = (nombre = "amiga") =&gt; {
+  return `Hola, ${nombre}`;
+};
+
+const duplicar = numero =&gt; numero * 2;
+
+console.log(saludar("Luis"));
+console.log(duplicar(4));</code></pre>
+          <p>Si el cuerpo tiene una sola expresión, se puede devolver sin escribir <code>return</code> ni llaves. Los parámetros por defecto se usan cuando falta el argumento o vale <code>undefined</code>.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript arrays push pop map filter find includes some every reduce">
+          <span class="reference-tag">JAVASCRIPT · MÉTODOS DE ARRAYS</span>
+          <h3>Buscar, filtrar y transformar datos</h3>
+          <p>Hay métodos que devuelven un nuevo array y otros que modifican el original. Escoge según quieras conservar los datos de entrada.</p>
+          <pre><code>const notas = [4, 8, 6, 9];
+
+const aprobadas = notas.filter(nota =&gt; nota &gt;= 5);
+const conPuntos = notas.map(nota =&gt; nota + 1);
+const primeraAlta = notas.find(nota =&gt; nota &gt; 8);
+const haySuspenso = notas.some(nota =&gt; nota &lt; 5);
+const todasValidas = notas.every(nota =&gt; nota &gt;= 0);
+
+notas.push(7); // modifica el array original</code></pre>
+          <p><code>filter</code> devuelve coincidencias; <code>find</code>, la primera; <code>map</code>, valores transformados; <code>some</code>/<code>every</code>, booleanos. <code>reduce</code> acumula un resultado, como una suma.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript strings cadenas template literals plantillas interpolacion includes slice trim">
+          <span class="reference-tag">JAVASCRIPT · CADENAS DE TEXTO</span>
+          <h3>Combinar y limpiar texto</h3>
+          <p>Las comillas invertidas crean una plantilla literal, donde <code>${...}</code> inserta expresiones.</p>
+          <pre><code>const nombre = "Marta";
+const mensaje = `Hola, ${nombre}`;
+
+const limpio = "  JavaScript  ".trim();
+const tieneJava = limpio.includes("Java");
+const parte = limpio.slice(0, 4);
+
+console.log(mensaje, tieneJava, parte);</code></pre>
+          <p>Las cadenas son inmutables: métodos como <code>trim()</code> devuelven otro texto, no modifican el original. Otros métodos útiles son <code>toLowerCase()</code>, <code>replace()</code> y <code>split()</code>.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript destructuring desestructuracion spread rest object array">
+          <span class="reference-tag">JAVASCRIPT · DESESTRUCTURACIÓN Y SPREAD</span>
+          <h3>Extraer y copiar datos</h3>
+          <p>La desestructuración extrae valores; <code>...</code> puede expandir un array u objeto. La copia es superficial: objetos anidados siguen compartidos.</p>
+          <pre><code>const persona = { nombre: "Ana", edad: 20 };
+const { nombre, edad } = persona;
+
+const numeros = [1, 2, 3];
+const [primero, segundo] = numeros;
+const copia = [...numeros, 4];
+
+const actualizada = {
+  ...persona,
+  edad: 21
+};</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="javascript clases class constructor new extends herencia">
+          <span class="reference-tag">JAVASCRIPT · CLASES</span>
+          <h3>Crear objetos con una plantilla</h3>
+          <p>Una clase agrupa la creación de objetos y sus métodos. En JavaScript las clases se basan en prototipos.</p>
+          <pre><code>class Persona {
+  constructor(nombre) {
+    this.nombre = nombre;
+  }
+
+  presentarse() {
+    return `Hola, soy ${this.nombre}`;
+  }
+}
+
+const ana = new Persona("Ana");
+console.log(ana.presentarse());</code></pre>
+          <p><code>extends</code> permite heredar de otra clase y <code>super()</code> llama al constructor base. Para datos simples, un objeto literal puede ser suficiente.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript querySelectorAll DOM NodeList forEach seleccionar elementos">
+          <span class="reference-tag">JAVASCRIPT · SELECCIONAR ELEMENTOS</span>
+          <h3>Buscar uno o varios elementos del DOM</h3>
+          <p><code>querySelector</code> devuelve el primer resultado o <code>null</code>; <code>querySelectorAll</code> devuelve una lista estática que puedes recorrer.</p>
+          <pre><code>const primero = document.querySelector(".aviso");
+const enlaces = document.querySelectorAll("nav a");
+
+if (primero) {
+  primero.classList.add("visible");
+}
+
+enlaces.forEach((enlace) =&gt; {
+  console.log(enlace.href);
+});</code></pre>
+          <p>Los selectores usan la misma sintaxis que CSS. Comprueba que el elemento existe antes de leer o cambiar sus propiedades.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript eventos event listener target currentTarget preventDefault propagation">
+          <span class="reference-tag">JAVASCRIPT · OBJETO EVENT</span>
+          <h3>Leer información de un evento</h3>
+          <p>El navegador pasa un objeto al callback. Contiene el elemento que originó el evento y métodos para controlar el comportamiento predeterminado.</p>
+          <pre><code>const enlace = document.querySelector("a");
+
+enlace.addEventListener("click", (evento) =&gt; {
+  console.log(evento.target);
+  console.log(evento.currentTarget);
+  evento.preventDefault();
+});</code></pre>
+          <p><code>target</code> es el origen real; <code>currentTarget</code> es el elemento con el listener. <code>preventDefault()</code> cancela una acción del navegador; <code>stopPropagation()</code> detiene el recorrido del evento y no debe usarse sin necesidad.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript delegacion eventos event bubbling closest lista click">
+          <span class="reference-tag">JAVASCRIPT · DELEGACIÓN DE EVENTOS</span>
+          <h3>Gestionar clics de muchos elementos</h3>
+          <p>El burbujeo permite escuchar en un contenedor los clics de sus descendientes. Así evitas registrar un listener por cada botón.</p>
+          <pre><code>const lista = document.querySelector("#lista");
+
+lista.addEventListener("click", (evento) =&gt; {
+  const boton = evento.target.closest("button");
+  if (!boton || !lista.contains(boton)) return;
+
+  console.log("Elemento:", boton.dataset.id);
+});</code></pre>
+          <p>Comprueba que el elemento encontrado pertenece al contenedor. Es útil cuando los elementos se añaden después de cargar la página.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript async await promesas Promise asynchronous">
+          <span class="reference-tag">JAVASCRIPT · ASYNC Y AWAIT</span>
+          <h3>Esperar a una operación asíncrona</h3>
+          <p>Una función <code>async</code> devuelve una promesa. <code>await</code> espera su resultado sin bloquear el hilo de la página.</p>
+          <pre><code>async function cargarDatos() {
+  try {
+    const respuesta = await fetch("/api/datos");
+    if (!respuesta.ok) {
+      throw new Error(`HTTP ${respuesta.status}`);
+    }
+
+    const datos = await respuesta.json();
+    console.log(datos);
+  } catch (error) {
+    console.error("No se pudieron cargar los datos", error);
+  }
+}</code></pre>
+          <p>Usa <code>try/catch</code> para manejar rechazos y errores. No olvides revisar <code>respuesta.ok</code>: <code>fetch</code> no rechaza automáticamente en respuestas HTTP 404 o 500.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript fetch api GET POST headers json content-type red">
+          <span class="reference-tag">JAVASCRIPT · FETCH Y API</span>
+          <h3>Enviar datos a un servidor</h3>
+          <p><code>fetch</code> realiza solicitudes de red y devuelve una promesa. Para JSON, serializa el cuerpo y declara su tipo de contenido.</p>
+          <pre><code>const respuesta = await fetch("/api/contacto", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ mensaje: "Hola" })
+});
+
+if (!respuesta.ok) {
+  throw new Error(`Error HTTP ${respuesta.status}`);
+}
+
+const resultado = await respuesta.json();</code></pre>
+          <p>Las rutas, permisos CORS y autenticación dependen del servidor. Nunca publiques secretos privados en el JavaScript del navegador.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript JSON parse stringify datos serializar">
+          <span class="reference-tag">JAVASCRIPT · JSON</span>
+          <h3>Convertir entre objetos y texto JSON</h3>
+          <p>JSON es un formato de texto para intercambiar datos. No admite funciones ni <code>undefined</code>.</p>
+          <pre><code>const persona = { nombre: "Ana", edad: 20 };
+const textoJson = JSON.stringify(persona);
+
+const objeto = JSON.parse(textoJson);
+console.log(objeto.nombre);</code></pre>
+          <p><code>JSON.parse</code> puede fallar si el texto está mal formado. Usa <code>try/catch</code> si los datos provienen de una entrada externa.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript localStorage sessionStorage almacenamiento navegador guardar datos">
+          <span class="reference-tag">JAVASCRIPT · ALMACENAMIENTO LOCAL</span>
+          <h3>Guardar una preferencia en el navegador</h3>
+          <p><code>localStorage</code> persiste entre sesiones; <code>sessionStorage</code> dura la sesión de esa pestaña. Ambos guardan cadenas.</p>
+          <pre><code>localStorage.setItem("tema", "oscuro");
+
+const tema = localStorage.getItem("tema");
+console.log(tema);
+
+localStorage.removeItem("tema");
+// localStorage.clear() borra todo el origen</code></pre>
+          <p>No guardes contraseñas, tokens sensibles ni información privada en almacenamiento accesible desde JavaScript. Trata el contenido recuperado como dato no confiable.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript setTimeout setInterval clearTimeout temporizador">
+          <span class="reference-tag">JAVASCRIPT · TEMPORIZADORES</span>
+          <h3>Ejecutar algo después de un intervalo</h3>
+          <p><code>setTimeout</code> programa una ejecución; <code>setInterval</code> repite. Los temporizadores no garantizan exactitud de reloj.</p>
+          <pre><code>const temporizador = setTimeout(() =&gt; {
+  console.log("Han pasado dos segundos");
+}, 2000);
+
+clearTimeout(temporizador);
+
+const intervalo = setInterval(() =&gt; {
+  console.log("Repite");
+}, 1000);
+
+clearInterval(intervalo);</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="javascript date Intl formato fecha numero internacionalizacion">
+          <span class="reference-tag">JAVASCRIPT · FECHAS E INTERNACIONALIZACIÓN</span>
+          <h3>Mostrar fechas y números según idioma</h3>
+          <p>Usa <code>Intl</code> para formatear valores según el idioma y la región, en lugar de construir el formato a mano.</p>
+          <pre><code>const fecha = new Date();
+const fechaLocal = new Intl.DateTimeFormat(
+  "es-ES",
+  { dateStyle: "long" }
+).format(fecha);
+
+const precio = new Intl.NumberFormat(
+  "es-ES",
+  { style: "currency", currency: "EUR" }
+).format(12.5);
+
+console.log(fechaLocal, precio);</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="javascript map set colecciones clave valor unico">
+          <span class="reference-tag">JAVASCRIPT · MAP Y SET</span>
+          <h3>Usar colecciones especializadas</h3>
+          <p><code>Map</code> asocia claves y valores; <code>Set</code> almacena valores únicos.</p>
+          <pre><code>const edades = new Map();
+edades.set("Ana", 20);
+console.log(edades.get("Ana"));
+
+const etiquetas = new Set(["html", "css", "html"]);
+etiquetas.add("javascript");
+console.log(etiquetas.size); // 3</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="javascript modulos import export type module">
+          <span class="reference-tag">JAVASCRIPT · MÓDULOS</span>
+          <h3>Separar el código en archivos</h3>
+          <p>Los módulos permiten exportar funciones y traerlas desde otros archivos. En HTML se cargan con <code>type="module"</code>.</p>
+          <pre><code>// matematicas.js
+export function sumar(a, b) {
+  return a + b;
+}
+
+// app.js
+import { sumar } from "./matematicas.js";
+console.log(sumar(2, 3));</code></pre>
+          <p>Los módulos tienen ámbito propio y se ejecutan en modo estricto. Para usar <code>import</code> en el navegador, sirve la página desde un servidor de desarrollo; abrir algunos módulos como archivo local puede estar bloqueado.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript seguridad XSS innerHTML textContent sanitizar">
+          <span class="reference-tag">JAVASCRIPT · SEGURIDAD EN EL DOM</span>
+          <h3>Mostrar texto sin interpretarlo como HTML</h3>
+          <p>Si insertas texto de una persona usuaria como HTML, podría ejecutarse contenido no deseado. Para texto plano utiliza <code>textContent</code>.</p>
+          <pre><code>const nombre = entradaUsuario;
+const salida = document.querySelector("#salida");
+
+salida.textContent = nombre;
+
+// Evita asignar datos sin verificar a innerHTML:
+// salida.innerHTML = nombre;</code></pre>
+          <p>Valida entradas en el servidor y en el cliente según el uso. No confíes en que ocultar un botón o validar en el navegador proteja por sí solo un servicio.</p>
+        </article>
+
+        <article class="reference-card" data-search="javascript depurar console log debugger devtools errores">
+          <span class="reference-tag">JAVASCRIPT · DEPURACIÓN</span>
+          <h3>Encontrar errores con las herramientas del navegador</h3>
+          <p>La consola muestra mensajes y errores; los puntos de interrupción permiten pausar el programa y revisar variables paso a paso.</p>
+          <pre><code>console.log("Valor:", valor);
+console.warn("Revisa este caso");
+console.error("La operación falló");
+
+function calcular(total, cantidad) {
+  debugger;
+  return total / cantidad;
+}</code></pre>
+          <p>Abre las herramientas del desarrollador, revisa la pestaña Console y coloca breakpoints en Sources. Quita <code>debugger</code> y mensajes de prueba antes de publicar.</p>
+        </article>
+      </div>
+      <p class="no-results" id="no-results" hidden>No hay ejemplos relacionados. Prueba con otra búsqueda o borra el texto.</p>
+    </section>
+  </main>
+  <footer class="reference-footer">
+    <p>Chuleta web: consulta los ejemplos, pruébalos y adáptalos a tu proyecto.</p>
+    <a href="#top">Volver arriba ↑</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guía de CSS: selectores, colores, tipografía, listas, caja, posicionamiento, Flexbox, Grid y responsive.">
+  <title>CSS | Chuleta web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="reference-page">
+  <header class="reference-header" id="top">
+    <a class="reference-brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>CHULETA WEB<small>HTML · CSS · JAVASCRIPT</small></span></a>
+    <nav class="reference-nav" aria-label="Guías de consulta">
+      <a href="index.html">HTML</a>
+      <a href="css.html" aria-current="page">CSS</a>
+      <a href="javascript.html">JavaScript</a>
+    </nav>
+  </header>
+  <main>
+    <section class="reference-hero">
+      <div class="reference-wrap">
+        <p class="eyebrow">02 / ESTILO Y PRESENTACIÓN</p>
+        <h1>DA FORMA CON <em>CSS.</em></h1>
+        <p class="reference-intro">CSS controla los colores, el espacio y la distribución de los elementos. Explora propiedades, selectores y técnicas de diseño adaptable.</p>
+        <form class="reference-search" role="search">
+          <label class="visually-hidden" for="topic-search">Buscar en la guía de CSS</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="topic-search" type="search" placeholder="Prueba: lista con puntos, float, flexbox, móvil..." autocomplete="off">
+          <button type="submit">BUSCAR</button>
+        </form>
+        <p class="search-hint">Prueba: <button type="button" class="search-suggestion" data-query="list-style-type">lista con puntos</button>, <button type="button" class="search-suggestion" data-query="float">float</button>, <button type="button" class="search-suggestion" data-query="flexbox">flexbox</button>, <button type="button" class="search-suggestion" data-query="responsive">móvil</button>.</p>
+      </div>
+    </section>
+    <section class="reference-content reference-wrap" aria-labelledby="topics-title">
+      <div class="reference-section-heading">
+        <div>
+          <p class="eyebrow">SELECTORES, PROPIEDADES Y DISEÑO</p>
+          <h2 id="topics-title">GUÍA DE <em>CSS.</em></h2>
+        </div>
+        <p id="search-status" class="search-status" role="status" aria-live="polite">Mostrando todos los ejemplos.</p>
+      </div>
+      <div class="reference-grid" id="reference-grid">
+        <article class="reference-card" data-search="css selector clase class estilo color texto">
+          <span class="reference-tag">CSS · SELECTORES</span>
+          <h3>Seleccionar elementos</h3>
+          <p>Un punto selecciona una clase y una almohadilla selecciona un elemento por su identificador.</p>
+          <pre><code>/* Todos los párrafos */
+p { color: #ddd; }
+
+/* Elementos con class="aviso" */
+.aviso { color: tomato; }
+
+/* Elemento con id="titulo" */
+#titulo { font-size: 2rem; }</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="css caja box model margen margin relleno padding borde border ancho">
+          <span class="reference-tag">CSS · ESPACIADO</span>
+          <h3>Margen, relleno y borde</h3>
+          <p><code>padding</code> separa el contenido del borde; <code>margin</code> separa el elemento de los demás.</p>
+          <pre><code>.tarjeta {
+  margin: 16px;
+  padding: 20px;
+  border: 1px solid #b7a06c;
+  box-sizing: border-box;
+}</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="css posicion posicionamiento relative absoluto absolute fijo fixed adhesivo sticky flotante position top right left bottom">
+          <span class="reference-tag">CSS · POSICIONAMIENTO</span>
+          <h3>Posición relativa y fija</h3>
+          <p><code>position</code> permite colocar elementos. <code>absolute</code> se posiciona respecto a un contenedor <code>relative</code>; <code>fixed</code> queda fijo a la ventana.</p>
+          <pre><code>.aviso {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+}
+
+.menu {
+  position: sticky;
+  top: 0;
+}
+
+.contenedor {
+  position: relative;
+}</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="css float flotante flotar imagen texto clearfix">
+          <span class="reference-tag">CSS · FLOAT</span>
+          <h3>Flotar una imagen</h3>
+          <p><code>float</code> hace que el texto rodee una imagen. Es útil para este efecto; no es la opción recomendada para maquetar toda la página.</p>
+          <pre><code>.imagen-articulo {
+  float: left;
+  width: 140px;
+  margin: 0 16px 10px 0;
+}
+
+.fin-flotado {
+  clear: both;
+}</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="css flexbox flex alinear centrar columnas fila justify-content align-items">
+          <span class="reference-tag">CSS · FLEXBOX</span>
+          <h3>Alinear con Flexbox</h3>
+          <p>Flexbox distribuye elementos en una fila o columna y facilita alinearlos y centrarlos.</p>
+          <pre><code>.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="css grid cuadricula columnas filas rejilla diseño dos columnas">
+          <span class="reference-tag">CSS · GRID</span>
+          <h3>Crear columnas con Grid</h3>
+          <p>Grid crea una cuadrícula. Esta regla distribuye el contenido en dos columnas del mismo tamaño.</p>
+          <pre><code>.cuadricula {
+  display: grid;
+  grid-template-columns:
+    repeat(2, 1fr);
+  gap: 16px;
+}</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="css responsive movil media query pantallas pequeñas">
+          <span class="reference-tag">CSS · RESPONSIVE</span>
+          <h3>Adaptar a móvil</h3>
+          <p>Una media query cambia los estilos cuando la pantalla es estrecha; aquí la cuadrícula pasa a una columna.</p>
+          <pre><code>@media (max-width: 600px) {
+  .cuadricula {
+    grid-template-columns: 1fr;
+  }
+}</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html css listas list-style-type list-style-position list-style-image disc circle square decimal roman alpha viñeta marcador">
+          <span class="reference-tag">CSS · ESTILO DE LISTAS</span>
+          <h3>Elegir el marcador de una lista</h3>
+          <p>Usa <code>list-style-type</code> para cambiar puntos o números; <code>list-style-position</code> coloca el marcador dentro o fuera del texto.</p>
+          <pre><code>ul.puntos {
+  list-style-type: square; /* disc, circle, square, none */
+}
+
+ol.numerada {
+  list-style-type: upper-roman;
+  /* decimal, decimal-leading-zero,
+     lower-alpha, upper-alpha,
+     lower-roman, upper-roman */
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+li { margin-block: 0.4rem; }</code></pre>
+          <p>También existen <code>inside</code> y <code>outside</code> para <code>list-style-position</code>, o una imagen con <code>list-style-image</code>. La forma corta <code>list-style</code> acepta tipo, posición e imagen.</p>
+        </article>
+
+        <article class="reference-card" data-search="css reglas sintaxis selector propiedad valor comentario cascading hoja externa link">
+          <span class="reference-tag">CSS · SINTAXIS</span>
+          <h3>Cómo se escribe una regla CSS</h3>
+          <p>Un selector elige elementos; cada declaración combina propiedad y valor. Las llaves contienen declaraciones y cada una termina en punto y coma.</p>
+          <pre><code>/* selector { propiedad: valor; } */
+p {
+  color: #263b32;
+  font-size: 1rem;
+}
+
+.aviso {
+  background-color: #fff3cd;
+}</code></pre>
+          <p>Guarda las reglas en <code>estilos.css</code> y enlázalo desde <code>&lt;head&gt;</code> con <code>&lt;link rel="stylesheet" href="estilos.css"&gt;</code>. Un comentario CSS empieza con <code>/*</code> y termina con <code>*/</code>.</p>
+        </article>
+
+        <article class="reference-card" data-search="css selectores etiqueta clase id atributo descendiente hijo hermano hover">
+          <span class="reference-tag">CSS · SELECTORES</span>
+          <h3>Seleccionar uno o varios elementos</h3>
+          <p>Combina selectores para apuntar a elementos con precisión. Una clase empieza por punto; un id por <code>#</code>.</p>
+          <pre><code>p { color: #333; }              /* etiqueta */
+.tarjeta { padding: 1rem; }     /* clase */
+#inicio { scroll-margin: 1rem; }/* id */
+nav a { text-decoration: none; }/* descendiente */
+ul &gt; li { margin-block: .5rem; } /* hijo directo */
+input[type="email"] { width: 100%; }/* atributo */
+a:hover { color: tomato; }      /* estado */
+h2, h3 { line-height: 1.2; }    /* grupo */</code></pre>
+          <p>Otros combinadores: <code>A + B</code> selecciona el hermano siguiente; <code>A ~ B</code>, hermanos posteriores. El selector universal es <code>*</code>.</p>
+        </article>
+
+        <article class="reference-card" data-search="css cascada especificidad herencia important prioridad selector">
+          <span class="reference-tag">CSS · CASCADA Y ESPECIFICIDAD</span>
+          <h3>Por qué gana una regla sobre otra</h3>
+          <p>Si varias reglas coinciden, influyen origen, importancia, especificidad y orden. A igualdad, la última regla suele prevalecer. Algunas propiedades como color se heredan.</p>
+          <pre><code>p { color: navy; }        /* selector de etiqueta */
+.nota { color: green; }   /* clase: más específico */
+#aviso { color: red; }    /* id: aún más específico */
+
+/* Evita abusar de !important:
+.nota { color: black !important; }
+*/</code></pre>
+          <p>Para mantener CSS fácil de cambiar, prefiere clases reutilizables y selectores sencillos. <code>!important</code> dificulta sobrescribir estilos y rara vez es necesario.</p>
+        </article>
+
+        <article class="reference-card" data-search="css colores hexadecimal rgb rgba hsl nombre unidades px rem em porcentaje vw vh fr clamp">
+          <span class="reference-tag">CSS · COLORES Y UNIDADES</span>
+          <h3>Elegir colores y tamaños</h3>
+          <p>Usa nombres, hexadecimal, <code>rgb()</code>/<code>rgba()</code> o <code>hsl()</code>. El canal alfa controla transparencia.</p>
+          <pre><code>.panel {
+  color: #263b32;
+  background: rgb(245 242 232);
+  border-color: hsl(145 20% 35%);
+  padding: 1rem;
+  width: min(90%, 60rem);
+  font-size: clamp(1rem, 2vw, 1.25rem);
+}</code></pre>
+          <p><code>px</code> es fijo; <code>rem</code> depende del tamaño base del documento; <code>em</code> depende del contexto; <code>%</code> del contenedor; <code>vw</code>/<code>vh</code> de la ventana; <code>fr</code> reparte espacio en Grid. Para texto y diseños adaptables, suelen ser útiles <code>rem</code>, porcentajes, <code>min()</code>, <code>max()</code> y <code>clamp()</code>.</p>
+        </article>
+
+        <article class="reference-card" data-search="css caja box model box-sizing width height min-width max-width margin padding border">
+          <span class="reference-tag">CSS · MODELO DE CAJA</span>
+          <h3>Entender ancho, relleno, borde y margen</h3>
+          <p>De dentro hacia fuera: contenido, <code>padding</code>, <code>border</code> y <code>margin</code>. <code>border-box</code> hace que el ancho declarado incluya relleno y borde.</p>
+          <pre><code>* { box-sizing: border-box; }
+
+.tarjeta {
+  width: 300px;
+  max-width: 100%;
+  padding: 20px;
+  border: 1px solid #999;
+  margin: 0 auto;
+}</code></pre>
+          <p>Propiedades relacionadas: <code>width</code>, <code>height</code>, <code>min-width</code>, <code>max-width</code>, <code>min-height</code> y <code>max-height</code>. Los márgenes verticales pueden colapsar; el padding no.</p>
+        </article>
+
+        <article class="reference-card" data-search="css display block inline inline-block none flex grid visibility overflow">
+          <span class="reference-tag">CSS · DISPLAY Y DESBORDAMIENTO</span>
+          <h3>Decidir cómo fluye un elemento</h3>
+          <p><code>display</code> cambia el modelo de caja. <code>overflow</code> controla contenido que supera los límites.</p>
+          <pre><code>.bloque { display: block; }
+.en-linea { display: inline; }
+.boton-en-linea { display: inline-block; }
+.oculto { display: none; }
+.caja {
+  max-height: 12rem;
+  overflow: auto; /* visible, hidden, scroll */
+}</code></pre>
+          <p><code>block</code> empieza en línea nueva; <code>inline</code> fluye con el texto; <code>inline-block</code> permite dimensiones sin dejar el flujo. <code>display:none</code> quita el elemento del diseño; <code>visibility:hidden</code> lo oculta conservando su espacio.</p>
+        </article>
+
+        <article class="reference-card" data-search="css texto tipografia font-family font-size font-weight line-height text-align text-decoration">
+          <span class="reference-tag">CSS · TEXTO Y TIPOGRAFÍA</span>
+          <h3>Controlar cómo se lee el contenido</h3>
+          <p>Elige fuentes de respaldo y una altura de línea cómoda. Alinea párrafos con moderación: justificar puede dejar huecos grandes en pantallas estrechas.</p>
+          <pre><code>body {
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1 {
+  font-weight: 700;
+  text-align: center;
+}
+
+a { text-decoration: underline; }
+.mayusculas { text-transform: uppercase; }</code></pre>
+          <p>Otras propiedades: <code>font-style</code>, <code>letter-spacing</code>, <code>word-spacing</code>, <code>text-indent</code>, <code>text-shadow</code>, <code>white-space</code> y <code>overflow-wrap</code>.</p>
+        </article>
+
+        <article class="reference-card" data-search="css fondo background color image size position repeat gradient imagen">
+          <span class="reference-tag">CSS · FONDOS Y BORDES</span>
+          <h3>Fondos, esquinas y sombras</h3>
+          <p>Una imagen de fondo es decorativa; para imágenes importantes usa HTML con <code>alt</code>. Comprueba contraste entre texto y fondo.</p>
+          <pre><code>.tarjeta {
+  background-color: #fff;
+  background-image: linear-gradient(
+    120deg, #315b4e, #203f36
+  );
+  background-size: cover;
+  background-position: center;
+  border: 1px solid #d6ddd5;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #0002;
+}</code></pre>
+          <p>También puedes controlar <code>background-repeat</code>, <code>background-attachment</code>, <code>border-style</code>, <code>border-width</code>, <code>outline</code> y <code>opacity</code>. <code>outline</code> no ocupa espacio en el diseño.</p>
+        </article>
+
+        <article class="reference-card" data-search="css tabla table border-collapse border-spacing th td caption">
+          <span class="reference-tag">CSS · TABLAS</span>
+          <h3>Dar formato a tablas de datos</h3>
+          <p>Combina bordes y añade espacio interior a las celdas. En pantallas pequeñas, permite desplazamiento horizontal si la tabla no cabe.</p>
+          <pre><code>.tabla-contenedor { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: .6rem;
+  border: 1px solid #aaa;
+  text-align: left;
+}
+thead { background: #e4eadf; }</code></pre>
+          <p><code>border-collapse: collapse</code> une bordes contiguos. Usa <code>caption</code> y encabezados <code>th</code> para que la información también se entienda con tecnologías de asistencia.</p>
+        </article>
+
+        <article class="reference-card" data-search="css formularios input textarea button focus hover disabled placeholder">
+          <span class="reference-tag">CSS · FORMULARIOS</span>
+          <h3>Estilizar campos y botones</h3>
+          <p>Conserva un indicador visible de foco para quien navega con teclado. No quites el outline sin ofrecer una alternativa clara.</p>
+          <pre><code>input, textarea, select {
+  width: 100%;
+  padding: .7rem;
+  border: 1px solid #899187;
+  border-radius: .3rem;
+  font: inherit;
+}
+
+button { cursor: pointer; }
+button:hover { background: #315b4e; }
+input:focus-visible {
+  outline: 3px solid #c95740;
+  outline-offset: 2px;
+}</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="css pseudoclases pseudoelementos before after hover focus active checked nth-child placeholder">
+          <span class="reference-tag">CSS · ESTADOS Y PSEUDOELEMENTOS</span>
+          <h3>Responder a interacción y posición</h3>
+          <p>Una pseudoclase selecciona un estado o posición; un pseudoelemento crea una parte decorativa del elemento.</p>
+          <pre><code>a:hover { color: tomato; }
+button:focus-visible { outline: 3px solid navy; }
+input:checked { accent-color: seagreen; }
+li:nth-child(odd) { background: #eee; }
+
+.nota::before {
+  content: "Nota: ";
+  font-weight: bold;
+}
+p::first-line { font-weight: bold; }</code></pre>
+          <p>Estados habituales: <code>:hover</code>, <code>:focus</code>, <code>:focus-visible</code>, <code>:active</code>, <code>:checked</code>, <code>:disabled</code>, <code>:first-child</code>, <code>:last-child</code> y <code>:nth-child()</code>. Pseudoelementos: <code>::before</code>, <code>::after</code>, <code>::first-letter</code>, <code>::first-line</code> y <code>::placeholder</code>.</p>
+        </article>
+
+        <article class="reference-card" data-search="css variables custom properties var root reutilizar tema">
+          <span class="reference-tag">CSS · VARIABLES</span>
+          <h3>Reutilizar valores con propiedades personalizadas</h3>
+          <p>Declara variables normalmente en <code>:root</code> y recupéralas con <code>var()</code>. Se pueden sobrescribir en una sección o tema.</p>
+          <pre><code>:root {
+  --color-principal: #315b4e;
+  --espacio: 1rem;
+}
+
+.boton {
+  color: white;
+  background: var(--color-principal);
+  padding: var(--espacio);
+}</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="css transform transition animation movimiento reduce motion">
+          <span class="reference-tag">CSS · TRANSICIONES Y ANIMACIONES</span>
+          <h3>Añadir movimiento con cuidado</h3>
+          <p><code>transition</code> suaviza cambios de estado; <code>transform</code> mueve, rota o escala sin cambiar el flujo del documento.</p>
+          <pre><code>.tarjeta {
+  transition: transform .2s ease;
+}
+.tarjeta:hover {
+  transform: translateY(-4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}</code></pre>
+          <p>Las animaciones más avanzadas usan <code>@keyframes</code> y <code>animation</code>. Respeta la preferencia del usuario para reducir movimiento.</p>
+        </article>
+
+        <article class="reference-card" data-search="css imagenes object-fit object-position aspect-ratio max-width responsive">
+          <span class="reference-tag">CSS · IMÁGENES ADAPTABLES</span>
+          <h3>Mantener imágenes dentro del diseño</h3>
+          <p>Evita que una imagen supere su contenedor; <code>object-fit</code> define cómo se recorta dentro de una caja con dimensiones.</p>
+          <pre><code>img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.miniatura {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover; /* o contain */
+  object-position: center;
+}</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="css flexbox flex-direction flex-wrap justify-content align-items align-content gap order flex-grow flex-shrink">
+          <span class="reference-tag">CSS · FLEXBOX EN DETALLE</span>
+          <h3>Controlar filas, columnas y espacio</h3>
+          <p>Flexbox distribuye elementos en un eje principal. Cambia la dirección, el salto de línea y la alineación desde el contenedor.</p>
+          <pre><code>.fila {
+  display: flex;
+  flex-direction: row; /* row o column */
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.elemento {
+  flex: 1 1 12rem;
+}</code></pre>
+          <p><code>justify-content</code> alinea sobre el eje principal; <code>align-items</code>, sobre el transversal. <code>gap</code> crea separaciones. En los hijos, <code>flex-grow</code>, <code>flex-shrink</code> y <code>flex-basis</code> controlan cómo ocupan espacio. Usa <code>order</code> con cuidado para no contradecir el orden de lectura.</p>
+        </article>
+
+        <article class="reference-card" data-search="css grid cuadricula template-columns template-rows minmax auto-fit auto-fill repeat areas">
+          <span class="reference-tag">CSS · GRID AUTOMÁTICO</span>
+          <h3>Crear una cuadrícula que se adapta sola</h3>
+          <p><code>minmax()</code> limita el tamaño de las columnas. <code>auto-fit</code> ajusta el número de columnas al espacio disponible.</p>
+          <pre><code>.galeria {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+}
+
+.pagina {
+  display: grid;
+  grid-template-areas:
+    "cabecera cabecera"
+    "menu     contenido"
+    "pie      pie";
+  grid-template-columns: 14rem 1fr;
+}</code></pre>
+          <p>En el ejemplo de áreas, asigna <code>grid-area</code> a los hijos. Usa Grid para filas y columnas a la vez; Flexbox es más directo para una sola dirección.</p>
+        </article>
+
+        <article class="reference-card" data-search="css grid-template-areas grid-area layout nombrar areas">
+          <span class="reference-tag">CSS · ÁREAS DE GRID</span>
+          <h3>Nombrar zonas del diseño</h3>
+          <p>Las cadenas de <code>grid-template-areas</code> son un mapa visual de las filas y columnas.</p>
+          <pre><code>.pagina {
+  display: grid;
+  grid-template-areas:
+    "cabecera cabecera"
+    "navegacion principal"
+    "pie pie";
+  grid-template-columns: 14rem 1fr;
+  gap: 1rem;
+}
+
+header { grid-area: cabecera; }
+nav { grid-area: navegacion; }
+main { grid-area: principal; }
+footer { grid-area: pie; }</code></pre>
+          <p>Un punto (<code>.</code>) representa una celda sin nombre. Las filas deben formar rectángulos: no se pueden crear áreas con formas discontinuas.</p>
+        </article>
+
+        <article class="reference-card" data-search="css position static relative absolute fixed sticky z-index top bottom left right stacking">
+          <span class="reference-tag">CSS · POSITION Y Z-INDEX</span>
+          <h3>Colocar y superponer elementos</h3>
+          <p><code>absolute</code> se calcula desde el ancestro posicionado más cercano; <code>fixed</code>, normalmente desde la ventana; <code>sticky</code> se adhiere al desplazarse dentro de su contenedor.</p>
+          <pre><code>.tarjeta { position: relative; }
+
+.etiqueta {
+  position: absolute;
+  inset: .5rem .5rem auto auto;
+  z-index: 1;
+}
+
+.barra {
+  position: sticky;
+  top: 0;
+}</code></pre>
+          <p>El valor por defecto es <code>static</code>. <code>z-index</code> organiza capas dentro de contextos de apilamiento; valores enormes no siempre superan otros contextos. Propiedades lógicas como <code>inset</code> evitan depender de izquierda/derecha.</p>
+        </article>
+
+        <article class="reference-card" data-search="css float left right clear flujo texto imagen clearfix flow-root">
+          <span class="reference-tag">CSS · FLOAT Y CLEAR</span>
+          <h3>Dejar que el texto rodee una imagen</h3>
+          <p><code>float</code> desplaza una caja a un lado y permite que el texto fluya alrededor. Para maquetar columnas nuevas, prefiere Flexbox o Grid.</p>
+          <pre><code>.articulo { display: flow-root; }
+
+.articulo img {
+  float: left;
+  width: min(40%, 12rem);
+  margin: 0 1rem .75rem 0;
+}
+
+.imagen-derecha {
+  float: right;
+  margin: 0 0 .75rem 1rem;
+}
+
+.sin-flotar { clear: both; }</code></pre>
+          <p><code>display: flow-root</code> contiene los flotantes del artículo sin hacks. <code>clear</code> evita que un elemento quede junto a un float. Usa imágenes con ancho adaptable y texto alternativo.</p>
+        </article>
+
+        <article class="reference-card" data-search="css responsive media queries mobile first breakpoints prefers-color-scheme prefers-reduced-motion">
+          <span class="reference-tag">CSS · DISEÑO RESPONSIVE</span>
+          <h3>Empezar por móvil y ampliar</h3>
+          <p>Escribe primero el diseño simple y agrega cambios cuando el contenido ya no quepa. Los breakpoints dependen del diseño, no de modelos concretos de teléfono.</p>
+          <pre><code>.contenido {
+  width: min(100% - 2rem, 70rem);
+  margin-inline: auto;
+}
+
+.columnas { display: grid; gap: 1rem; }
+
+@media (min-width: 48rem) {
+  .columnas {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body { color: #eee; background: #171914; }
+}</code></pre>
+          <p><code>@media</code> también detecta impresión, orientación, contraste o movimiento reducido. Prueba anchos intermedios y usa imágenes y texto que puedan encogerse.</p>
+        </article>
+
+        <article class="reference-card" data-search="css container queries container-type container-name componente responsive">
+          <span class="reference-tag">CSS · CONTAINER QUERIES</span>
+          <h3>Adaptar un componente a su contenedor</h3>
+          <p>Una media query mira la ventana; una container query permite que un componente cambie según el espacio de su propio contenedor.</p>
+          <pre><code>.zona-tarjetas {
+  container-type: inline-size;
+}
+
+.tarjeta {
+  display: grid;
+  gap: .75rem;
+}
+
+@container (min-width: 34rem) {
+  .tarjeta {
+    grid-template-columns: 10rem 1fr;
+  }
+}</code></pre>
+          <p>Define <code>container-type</code> en un ancestro. Es útil para componentes reutilizables dentro de columnas o paneles de anchura variable.</p>
+        </article>
+
+        <article class="reference-card" data-search="css unidades logicas margin-inline padding-block inset writing-mode">
+          <span class="reference-tag">CSS · PROPIEDADES LÓGICAS</span>
+          <h3>Espaciado que respeta la dirección del texto</h3>
+          <p>Las propiedades lógicas expresan inicio, final, eje en línea y eje de bloque. Se adaptan mejor a idiomas escritos de derecha a izquierda o en vertical.</p>
+          <pre><code>.panel {
+  margin-inline: auto;
+  padding-block: 1rem 2rem;
+  padding-inline: 1.5rem;
+  border-inline-start: 4px solid seagreen;
+}
+
+.insignia {
+  inset-block-start: 0;
+  inset-inline-end: 0;
+}</code></pre>
+          <p>Equivalencias aproximadas en escritura horizontal: <code>margin-inline</code> controla izquierda/derecha; <code>padding-block</code>, arriba/abajo; <code>inset-inline-end</code>, el borde final.</p>
+        </article>
+
+        <article class="reference-card" data-search="css centrar elemento margin auto flexbox grid place-items">
+          <span class="reference-tag">CSS · CENTRAR ELEMENTOS</span>
+          <h3>Formas habituales de centrar</h3>
+          <p>Elige la técnica según si quieres centrar texto, un bloque o varios elementos en un contenedor.</p>
+          <pre><code>/* Centrar un bloque con ancho definido */
+.bloque {
+  width: min(90%, 40rem);
+  margin-inline: auto;
+}
+
+/* Centrar en ambos ejes con Grid */
+.centro {
+  display: grid;
+  place-items: center;
+  min-height: 12rem;
+}
+
+/* Centrar texto */
+.texto { text-align: center; }</code></pre>
+          <p><code>margin: auto</code> horizontal necesita que el bloque tenga un ancho limitado. <code>text-align</code> alinea texto y contenido en línea, no centra por sí solo un bloque cualquiera.</p>
+        </article>
+
+        <article class="reference-card" data-search="css @font-face fuentes tipografia font-family woff2">
+          <span class="reference-tag">CSS · FUENTES PERSONALIZADAS</span>
+          <h3>Cargar una fuente propia</h3>
+          <p>Define un nombre con <code>@font-face</code>, indica el archivo y proporciona fuentes de respaldo.</p>
+          <pre><code>@font-face {
+  font-family: "MiFuente";
+  src: url("fuentes/mi-fuente.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: "MiFuente", Arial, sans-serif;
+}</code></pre>
+          <p>Usa archivos con licencia adecuada y evita cargar variantes que no necesitas. <code>font-display: swap</code> permite mostrar texto mientras carga la fuente.</p>
+        </article>
+
+        <article class="reference-card" data-search="css keyframes animation duración easing iteration fill mode">
+          <span class="reference-tag">CSS · KEYFRAMES</span>
+          <h3>Definir una animación por etapas</h3>
+          <p><code>@keyframes</code> describe cómo cambian propiedades durante una animación; <code>animation</code> decide su duración y repetición.</p>
+          <pre><code>@keyframes aparecer {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.mensaje {
+  animation: aparecer .35s ease-out both;
+}</code></pre>
+          <p>Evita animar muchas propiedades de layout en cada fotograma. Comprueba movimiento reducido y no uses animaciones para ocultar contenido esencial.</p>
+        </article>
+
+        <article class="reference-card" data-search="css print imprimir media print papel">
+          <span class="reference-tag">CSS · IMPRESIÓN</span>
+          <h3>Preparar una página para imprimir</h3>
+          <p>Una consulta de medios <code>print</code> permite ocultar navegación y reducir fondos cuando se imprime o se guarda como PDF.</p>
+          <pre><code>@media print {
+  nav, button, .solo-pantalla {
+    display: none !important;
+  }
+
+  body {
+    color: #000;
+    background: #fff;
+    font-size: 12pt;
+  }
+
+  a { color: inherit; }
+  article { break-inside: avoid; }
+}</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="css columnas column-count column-gap column-rule multicolumn">
+          <span class="reference-tag">CSS · TEXTO EN COLUMNAS</span>
+          <h3>Dividir texto largo en columnas</h3>
+          <p>El diseño multicolumna distribuye texto continuo como un periódico. No es lo mismo que Grid, que coloca elementos en celdas independientes.</p>
+          <pre><code>.texto-largo {
+  columns: 2 18rem;
+  column-gap: 2rem;
+  column-rule: 1px solid #ccc;
+}
+
+h2 {
+  column-span: all;
+}</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="css capas @layer cascade orden">
+          <span class="reference-tag">CSS · CAPAS DE CASCADA</span>
+          <h3>Ordenar estilos con @layer</h3>
+          <p>Las capas permiten definir un orden general para grupos de reglas y reducir conflictos entre estilos base, componentes y ajustes.</p>
+          <pre><code>@layer reset, base, componentes, ajustes;
+
+@layer base {
+  body { margin: 0; }
+}
+
+@layer componentes {
+  .boton { padding: .75rem 1rem; }
+}</code></pre>
+          <p>Declara el orden de las capas al principio. La cascada de reglas importantes tiene consideraciones distintas; no uses capas como sustituto de entender especificidad.</p>
+        </article>
+
+        <article class="reference-card" data-search="css is where not has selectores funciones pseudoclases">
+          <span class="reference-tag">CSS · SELECTORES MODERNOS</span>
+          <h3>Agrupar y excluir condiciones</h3>
+          <p><code>:is()</code> agrupa selectores; <code>:where()</code> hace lo mismo con especificidad cero; <code>:not()</code> excluye coincidencias.</p>
+          <pre><code>:is(h1, h2, h3) {
+  font-family: sans-serif;
+}
+
+nav :where(ul, ol) {
+  padding: 0;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}</code></pre>
+          <p><code>:has()</code> puede seleccionar un elemento según su contenido o descendientes, por ejemplo <code>article:has(img)</code>. Comprueba compatibilidad si tu público usa navegadores antiguos.</p>
+        </article>
+      </div>
+      <p class="no-results" id="no-results" hidden>No hay ejemplos relacionados. Prueba con otra búsqueda o borra el texto.</p>
+    </section>
+  </main>
+  <footer class="reference-footer">
+    <p>Chuleta web: consulta los ejemplos, pruébalos y adáptalos a tu proyecto.</p>
+    <a href="#top">Volver arriba ↑</a>
+  </footer>
+</body>
+</html>

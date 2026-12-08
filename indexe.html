@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Rincón de las Recetas</title>
+    <link rel="stylesheet" href="recetas.css">
+</head>
+
+<body>
+    <header id="inicio">
+        <h1>El Rincón de las Recetas</h1>
+        <p>Recetas fáciles para todos los días</p>
+        <nav aria-label="Inicio">
+            <ul>
+                <li><a href="#inicio">Inicio </a></li>
+                <li><a href="#recetas">Recetas</a></li>
+                <li><a href="#consejos">Consejos</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="presentacion">
+            <h2>Bienvenidos a mi cocina</h2>
+            <p>En este blog encontrarás recetas sencillas, económicas y perfectas para preparar en casa.</p>
+            <img src="imagenes/cocina.jpg" alt="Cocina preparada para elaborar recetas">
+            <p>Visita la página de <a href="recetas.html">todas las recetas</a>.</p>
+        </section>
+
+        <section id="recetas">
+            <h2>Mis recetas favoritas</h2>
+
+            <article id="tortilla">
+                <h3>Tortilla de patatas</h3>
+                <img src="imagenes/tortilla.jpg" alt="Tortilla de patatas servida en un plato">
+                <p>Una receta clásica que nunca falla.</p>
+                <h4>Ingredientes</h4>
+                <ul>
+                    <li>4 huevos</li>
+                    <li>3 patatas medianas</li>
+                    <li>1 cebolla</li>
+                    <li>Aceite de oliva</li>
+                    <li>Sal</li>
+                </ul>
+                <h4>Preparación</h4>
+                <ol>
+                    <li>Pela y corta las patatas.</li>
+                    <li>Fríe las patatas y la cebolla a fuego medio.</li>
+                    <li>Bate los huevos y mézclalos con las patatas.</li>
+                    <li>Cocina la mezcla por los dos lados en una sartén.</li>
+                </ol>
+                <p><strong>Consejo:</strong> deja reposar la mezcla cinco minutos antes de cocinarla.</p>
+            </article>
+
+            <article id="ensalada">
+                <h3>Ensalada César</h3>
+                <img src="imagenes/ensalada-cesar.jpg" alt="Ensalada César con pollo, picatostes y queso">
+                <p>Una ensalada fresca y sencilla para cualquier ocasión.</p>
+                <h4>Ingredientes</h4>
+                <ul>
+                    <li>Lechuga</li>
+                    <li>Pollo a la plancha</li>
+                    <li>Picatostes</li>
+                    <li>Queso parmesano</li>
+                    <li>Salsa César</li>
+                </ul>
+                <h4>Preparación</h4>
+                <p>Mezcla todos los ingredientes en un bol y añade la salsa por encima.</p>
+            </article>
+
+            <article id="bizcocho">
+                <h3>Bizcocho de chocolate</h3>
+                <img src="imagenes/bizcocho.jpg" alt="Bizcocho casero de chocolate">
+                <h4>Ingredientes</h4>
+                <ul>
+                    <li>200 g de harina</li>
+                    <li>150 g de azúcar</li>
+                    <li>3 huevos</li>
+                    <li>100 g de chocolate</li>
+                    <li>100 ml de leche</li>
+                </ul>
+                <h4>Tiempo de preparación</h4>
+                <table>
+                    <tbody>
+                        <tr>
+                            <th>Preparación</th>
+                            <th>Horno</th>
+                            <th>Total</th>
+                        </tr>
+                        <tr>
+                            <td>15 minutos</td>
+                            <td>35 minutos</td>
+                            <td>50 minutos</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+        </section>
+
+        <section id="consejos">
+            <h2>Consejos de cocina</h2>
+            <div class="consejo">
+                <h3>Cómo cortar una cebolla</h3>
+                <p>Utiliza un cuchillo bien afilado y trabaja sobre una superficie estable.</p>
+                <img src="imagenes/cebolla.jpg" alt="Cebolla preparada para cortar">
+            </div>
+            <div class="consejo">
+                <h3>Organización en la cocina</h3>
+                <p>Prepara todos los ingredientes antes de empezar a cocinar.</p>
+            </div>
+        </section>
+
+        <section id="sobre-mi">
+            <h2>Sobre mí</h2>
+            <div class="perfil">
+                <img src="imagenes/perfil.jpg" alt="Retrato de la persona que escribe las recetas">
+                <p>Soy aficionado a la cocina y me encanta compartir mis recetas.</p>
+            </div>
+            <h3>Mis redes sociales</h3>
+            <ul>
+                <li><a href="https://www.instagram.com">Instagram</a></li>
+                <li><a href="https://www.youtube.com">YouTube</a></li>
+                <li><a href="https://www.facebook.com">Facebook</a></li>
+            </ul>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>¿Tienes una sugerencia para una receta? Escríbeme.</p>
+            <p>Este formulario es un ejemplo y todavía no envía mensajes.</p>
+            <form>
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre">
+
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email">
+
+                <label for="receta">Tu receta favorita</label>
+                <textarea id="receta" name="receta" rows="4"></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <aside>
+            <h2>Recetas más populares</h2>
+            <ol>
+                <li><a href="#tortilla">Tortilla de patatas</a></li>
+                <li><a href="#ensalada">Ensalada César</a></li>
+                <li><a href="#bizcocho">Bizcocho de chocolate</a></li>
+            </ol>
+            <h3>Categorías</h3>
+            <ul>
+                <li>Postres</li>
+                <li>Platos principales</li>
+                <li>Entrantes</li>
+                <li>Recetas saludables</li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer id="pie">
+        <p>&copy; 2026 El Rincón de las Recetas</p>
+        <nav aria-label="Información legal">
+            <ul>
+                <li><a href="aviso-legal.html">Aviso legal</a></li>
+                <li><a href="privacidad.html">Política de privacidad</a></li>
+                <li><a href="cookies.html">Política de cookies</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+
+</html>

@@ -1,20 +1,1049 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guía de HTML: estructura, etiquetas, listas, tablas, formularios, imágenes y accesibilidad.">
+  <title>HTML | Chuleta web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="reference-page">
+  <header class="reference-header" id="top">
+    <a class="reference-brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>CHULETA WEB<small>HTML · CSS · JAVASCRIPT</small></span></a>
+    <nav class="reference-nav" aria-label="Guías de consulta">
+      <a href="index.html" aria-current="page">HTML</a>
+      <a href="css.html">CSS</a>
+      <a href="javascript.html">JavaScript</a>
+    </nav>
+  </header>
+  <main>
+    <section class="reference-hero">
+      <div class="reference-wrap">
+        <p class="eyebrow">01 / ESTRUCTURA Y CONTENIDO</p>
+        <h1>APRENDE <em>HTML.</em></h1>
+        <p class="reference-intro">HTML define la estructura y el significado de una página. Busca una etiqueta o un concepto y consulta ejemplos listos para adaptar.</p>
+        <form class="reference-search" role="search">
+          <label class="visually-hidden" for="topic-search">Buscar en la guía de HTML</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="topic-search" type="search" placeholder="Prueba: lista numerada, tabla, formulario, imagen..." autocomplete="off">
+          <button type="submit">BUSCAR</button>
+        </form>
+        <p class="search-hint">Prueba: <button type="button" class="search-suggestion" data-query="lista numerada">lista numerada</button>, <button type="button" class="search-suggestion" data-query="tabla">tabla</button>, <button type="button" class="search-suggestion" data-query="formulario">formulario</button>, <button type="button" class="search-suggestion" data-query="imagen alt">imagen alt</button>.</p>
+      </div>
+    </section>
+    <section class="reference-content reference-wrap" aria-labelledby="topics-title">
+      <div class="reference-section-heading">
+        <div>
+          <p class="eyebrow">ETIQUETAS, ATRIBUTOS Y EJEMPLOS</p>
+          <h2 id="topics-title">GUÍA DE <em>HTML.</em></h2>
+        </div>
+        <p id="search-status" class="search-status" role="status" aria-live="polite">Mostrando todos los ejemplos.</p>
+      </div>
+      <div class="reference-grid" id="reference-grid">
+        <article class="reference-card" data-search="html estructura documento plantilla inicio head body titulo meta">
+          <span class="reference-tag">HTML · ESTRUCTURA</span>
+          <h3>Estructura básica</h3>
+          <p>Esqueleto inicial de una página. El contenido visible se escribe dentro de <code>&lt;body&gt;</code>.</p>
+          <pre><code>&lt;!doctype html&gt;
+&lt;html lang="es"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Mi página&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;Hola, mundo&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        </article>
 
-<html>
+        <article class="reference-card" data-search="html tabla table tr th td filas columnas encabezado">
+          <span class="reference-tag">HTML · TABLAS</span>
+          <h3>Crear una tabla</h3>
+          <p><code>&lt;tr&gt;</code> crea una fila; <code>&lt;th&gt;</code> es un encabezado y <code>&lt;td&gt;</code> una celda normal.</p>
+          <pre><code>&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;Nombre&lt;/th&gt;&lt;th&gt;Edad&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Ana&lt;/td&gt;&lt;td&gt;20&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+        </article>
 
-    <head>
-    </head>
+        <article class="reference-card" data-search="html enlaces link a href navegar vinculo">
+          <span class="reference-tag">HTML · ENLACES</span>
+          <h3>Enlazar otra página</h3>
+          <p>Usa <code>&lt;a&gt;</code> para enlazar páginas o secciones. El atributo <code>href</code> indica el destino.</p>
+          <pre><code>&lt;a href="contacto.html"&gt;
+  Ir a contacto
+&lt;/a&gt;
 
-    <body>
-        <h1 style="color: blue;">Visite as seguintes praias</h1>
+&lt;a href="#precios"&gt;
+  Ver precios
+&lt;/a&gt;</code></pre>
+        </article>
 
-        <h2 style="background-color: black; color: white;">A Coruña</h2>
-        <p>Non deixe de visitar a praia de Carnota</p>
+        <article class="reference-card" data-search="html formulario form input label button enviar texto">
+          <span class="reference-tag">HTML · FORMULARIOS</span>
+          <h3>Campo y botón</h3>
+          <p>Relaciona cada <code>&lt;label&gt;</code> con el <code>id</code> del campo para que el formulario sea más accesible.</p>
+          <pre><code>&lt;label for="nombre"&gt;Nombre&lt;/label&gt;
+&lt;input id="nombre" name="nombre"
+       type="text" required&gt;
+&lt;button type="submit"&gt;
+  Enviar
+&lt;/button&gt;</code></pre>
+        </article>
 
-        <h2 style="background-color: black; color: white;">
-        </h2style>Lugo</h2>
-        <p>A praia das Catedrais debe visitarse cando a marea está baixa</p>
-        <p>Disfrute da súa visita</p>
-    </body>
+        <article class="reference-card" data-search="html etiqueta etiquetas documento doctype html head body title meta charset viewport link script defer noscript estructura">
+          <span class="reference-tag">HTML · DOCUMENTO</span>
+          <h3>Estructura y etiquetas del documento</h3>
+          <p>Un documento tiene una raíz <code>&lt;html&gt;</code>, metadatos en <code>&lt;head&gt;</code> y contenido visible en <code>&lt;body&gt;</code>. El título de la pestaña va en <code>&lt;title&gt;</code>, no en un encabezado.</p>
+          <pre><code>&lt;!doctype html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport"
+        content="width=device-width, initial-scale=1"&gt;
+  &lt;meta name="description"
+        content="Descripción de la página"&gt;
+  &lt;title&gt;Mi página&lt;/title&gt;
+  &lt;link rel="stylesheet" href="estilos.css"&gt;
+  &lt;script src="app.js" defer&gt;&lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;Contenido visible&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+          
+        </article>
 
+        <article class="reference-card" data-search="html etiquetas semantica header nav main section article aside footer address search div landmarks">
+          <span class="reference-tag">HTML · ESTRUCTURA SEMÁNTICA</span>
+          <h3>Organizar las zonas de la página</h3>
+          <p>Las etiquetas semánticas describen el propósito de cada zona. Usa una etiqueta genérica solo cuando ninguna semántica encaje.</p>
+          <pre><code>&lt;header&gt;Cabecera del sitio&lt;/header&gt;
+&lt;nav aria-label="Principal"&gt;...&lt;/nav&gt;
+&lt;main&gt;
+  &lt;article&gt;
+    &lt;h1&gt;Título del artículo&lt;/h1&gt;
+    &lt;section&gt;Un tema relacionado&lt;/section&gt;
+  &lt;/article&gt;
+  &lt;aside&gt;Información complementaria&lt;/aside&gt;
+&lt;/main&gt;
+&lt;footer&gt;Información final&lt;/footer&gt;</code></pre>
+          
+        </article>
+
+
+
+
+
+        <article class="reference-card" data-search="html listas ul ol li numerada numeros puntos viñetas bullet disc circle square type start reversed value anidada nested">
+          <span class="reference-tag">HTML · LISTAS</span>
+          <h3>Listas con puntos, números y sublistas</h3>
+          <p><code>&lt;ul&gt;</code> es una lista sin orden (normalmente puntos); <code>&lt;ol&gt;</code> es una secuencia ordenada (normalmente números). Cada entrada va en un <code>&lt;li&gt;</code>. Una sublista debe ir dentro del <code>&lt;li&gt;</code> que la introduce.</p>
+          <pre><code>&lt;!-- Puntos / viñetas --&gt;
+&lt;ul&gt;
+  &lt;li&gt;Harina&lt;/li&gt;
+  &lt;li&gt;Huevos&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;!-- Números: 1, 2, 3... --&gt;
+&lt;ol&gt;
+  &lt;li&gt;Precalienta el horno.&lt;/li&gt;
+  &lt;li&gt;Mezcla los ingredientes.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;!-- Sublista correctamente anidada --&gt;
+&lt;ul&gt;
+  &lt;li&gt;Programación
+    &lt;ul&gt;
+      &lt;li&gt;Java&lt;/li&gt;
+      &lt;li&gt;Python&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+          <p>Para cambiar la numeración: <code>type="1"</code> (1, 2), <code>"A"</code> (A, B), <code>"a"</code> (a, b), <code>"I"</code> (I, II) o <code>"i"</code> (i, ii). <code>start="5"</code> comienza en cinco; <code>reversed</code> cuenta hacia atrás. Para el estilo visual, prefiere CSS.</p>
+          <pre><code>&lt;ol type="A" start="3"&gt;
+  &lt;li&gt;Opción C&lt;/li&gt;
+  &lt;li&gt;Opción D&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html lista descripcion dl dt dd definicion termino descripcion">
+          <span class="reference-tag">HTML · LISTA DE DESCRIPCIONES</span>
+          <h3>Relacionar términos y definiciones</h3>
+          <p><code>&lt;dl&gt;</code> contiene términos <code>&lt;dt&gt;</code> y sus descripciones <code>&lt;dd&gt;</code>. Puede haber más de una descripción para un término.</p>
+          <pre><code>&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;Estructura y significado del contenido.&lt;/dd&gt;
+  &lt;dt&gt;CSS&lt;/dt&gt;
+  &lt;dd&gt;Presentación visual de la página.&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html enlaces a href target blank rel noopener noreferrer mailto tel descarga id fragmento">
+          <span class="reference-tag">HTML · ENLACES</span>
+          <h3>Enlaces internos, externos y de contacto</h3>
+          <p><code>href</code> es el destino. Un fragmento <code>#seccion</code> apunta a un elemento con ese <code>id</code>. Si abres otra pestaña, protege el enlace con <code>rel</code>.</p>
+          <pre><code>&lt;a href="pagina.html"&gt;Otra página&lt;/a&gt;
+&lt;a href="#contacto"&gt;Ir al contacto&lt;/a&gt;
+&lt;a href="mailto:hola@ejemplo.es"&gt;Correo&lt;/a&gt;
+&lt;a href="tel:+34123456789"&gt;Llamar&lt;/a&gt;
+&lt;a href="guia.pdf" download&gt;Descargar guía&lt;/a&gt;
+&lt;a href="https://ejemplo.es"
+   target="_blank" rel="noopener noreferrer"&gt;
+  Abrir sitio externo
+&lt;/a&gt;</code></pre>
+          <p>Usa texto que explique el destino, no «haz clic aquí». No uses <code>target="_blank"</code> si no aporta valor.</p>
+        </article>
+
+        <article class="reference-card" data-search="html imagen img src alt ancho height loading lazy picture source srcset responsive figure figcaption">
+          <span class="reference-tag">HTML · IMÁGENES</span>
+          <h3>Mostrar imágenes con texto alternativo</h3>
+          <p><code>src</code> es el archivo y <code>alt</code> describe su contenido. Si la imagen es decorativa, usa <code>alt=""</code>. Define dimensiones para evitar saltos de página.</p>
+          <pre><code>&lt;figure&gt;
+  &lt;img src="imagenes/tortilla.jpg"
+       alt="Tortilla de patatas en un plato"
+       width="800" height="600"
+       loading="lazy"&gt;
+  &lt;figcaption&gt;Tortilla casera&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+          <p>Para ofrecer varios tamaños o recortes, utiliza <code>&lt;picture&gt;</code>, <code>&lt;source&gt;</code>, <code>srcset</code> y <code>sizes</code>. <code>loading="lazy"</code> evita cargar antes imágenes lejanas a la pantalla.</p>
+          <pre><code>&lt;picture&gt;
+  &lt;source media="(max-width: 600px)"
+          srcset="foto-movil.jpg"&gt;
+  &lt;img src="foto-grande.jpg"
+       alt="Descripción de la foto"&gt;
+&lt;/picture&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html multimedia audio video source track subtitulos iframe embed object canvas map area">
+          <span class="reference-tag">HTML · AUDIO, VÍDEO Y CONTENIDO EXTERNO</span>
+          <h3>Incluir medios y recursos</h3>
+          <p>Proporciona controles y alternativas. Los subtítulos de vídeo se indican con <code>&lt;track&gt;</code>; no reproduzcas sonido automáticamente.</p>
+          <pre><code>&lt;video controls width="640"
+       poster="portada.jpg"&gt;
+  &lt;source src="video.mp4" type="video/mp4"&gt;
+  Tu navegador no puede reproducir este vídeo.
+&lt;/video&gt;
+
+&lt;audio controls&gt;
+  &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+  Tu navegador no puede reproducir este audio.
+&lt;/audio&gt;
+
+&lt;iframe title="Mapa de ubicación"
+        src="https://ejemplo.es/mapa"&gt;
+&lt;/iframe&gt;</code></pre>
+          <p><code>&lt;canvas&gt;</code> dibuja con JavaScript; <code>&lt;svg&gt;</code> crea gráficos vectoriales. <code>&lt;map&gt;</code> y <code>&lt;area&gt;</code> crean zonas clicables sobre imágenes. <code>&lt;embed&gt;</code> y <code>&lt;object&gt;</code> incrustan recursos: úsalos solo si los necesitas.</p>
+        </article>
+
+        <article class="reference-card" data-search="html tabla table caption thead tbody tfoot tr th td scope colspan rowspan colgroup col calendario horario">
+          <span class="reference-tag">HTML · TABLAS ACCESIBLES</span>
+          <h3>Encabezados, filas y celdas combinadas</h3>
+          <p>Usa tablas para datos tabulares, no para diseñar columnas de una página. <code>scope</code> asocia encabezados; <code>colspan</code> combina columnas y <code>rowspan</code> combina filas.</p>
+          <pre><code>&lt;table&gt;
+  &lt;caption&gt;Horario semanal&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th scope="col"&gt;Hora&lt;/th&gt;
+      &lt;th scope="col"&gt;Lunes&lt;/th&gt;
+      &lt;th scope="col"&gt;Martes&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;th scope="row"&gt;08:10&lt;/th&gt;
+      &lt;td rowspan="2"&gt;Biblioteca&lt;/td&gt;
+      &lt;td&gt;Programación&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope="row"&gt;09:00&lt;/th&gt;
+      &lt;td&gt;Matemáticas&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope="row"&gt;10:00&lt;/th&gt;
+      &lt;td colspan="2"&gt;Descanso&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+          <p><code>&lt;caption&gt;</code> titula la tabla; <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code> y <code>&lt;tfoot&gt;</code> agrupan filas. <code>&lt;tr&gt;</code> es fila, <code>&lt;th&gt;</code> encabezado y <code>&lt;td&gt;</code> dato. <code>&lt;colgroup&gt;</code> y <code>&lt;col&gt;</code> permiten aplicar estilos por columna.</p>
+        </article>
+
+        <article class="reference-card" data-search="html formulario form input label type text email password number date checkbox radio file submit required placeholder name value">
+          <span class="reference-tag">HTML · FORMULARIOS E INPUT</span>
+          <h3>Crear campos y validar entradas</h3>
+          <p>El atributo <code>name</code> es la clave enviada; <code>id</code> conecta con la etiqueta. El tipo correcto muestra un teclado y validación adecuados.</p>
+          <pre><code>&lt;form action="/contacto" method="post"&gt;
+  &lt;label for="correo"&gt;Correo&lt;/label&gt;
+  &lt;input id="correo" name="correo"
+         type="email" required&gt;
+
+  &lt;label for="edad"&gt;Edad&lt;/label&gt;
+  &lt;input id="edad" name="edad"
+         type="number" min="0" max="120"&gt;
+
+  &lt;label&gt;
+    &lt;input type="checkbox" name="avisos"&gt;
+    Acepto recibir avisos
+  &lt;/label&gt;
+  &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+          <p>Tipos frecuentes: <code>text</code>, <code>email</code>, <code>password</code>, <code>number</code>, <code>tel</code>, <code>url</code>, <code>date</code>, <code>time</code>, <code>search</code>, <code>checkbox</code>, <code>radio</code>, <code>file</code>, <code>range</code>, <code>color</code>, <code>submit</code> y <code>hidden</code>. Usa <code>required</code>, <code>min</code>, <code>max</code> y <code>pattern</code> cuando proceda.</p>
+        </article>
+
+        <article class="reference-card" data-search="html formulario select option optgroup textarea button fieldset legend datalist output meter progress">
+          <span class="reference-tag">HTML · OTROS CONTROLES</span>
+          <h3>Opciones, grupos y texto largo</h3>
+          <p>Agrupa controles relacionados con <code>&lt;fieldset&gt;</code> y su leyenda. El atributo <code>for</code> de <code>&lt;label&gt;</code> debe coincidir con el <code>id</code>.</p>
+          <pre><code>&lt;fieldset&gt;
+  &lt;legend&gt;Datos del pedido&lt;/legend&gt;
+  &lt;label for="plato"&gt;Plato&lt;/label&gt;
+  &lt;select id="plato" name="plato"&gt;
+    &lt;option value=""&gt;Elige uno&lt;/option&gt;
+    &lt;option value="sopa"&gt;Sopa&lt;/option&gt;
+  &lt;/select&gt;
+  &lt;label for="notas"&gt;Notas&lt;/label&gt;
+  &lt;textarea id="notas" name="notas"
+            rows="4"&gt;&lt;/textarea&gt;
+&lt;/fieldset&gt;</code></pre>
+          <p><code>&lt;button&gt;</code> activa una acción (indica <code>type="button"</code> o <code>submit</code>); <code>&lt;datalist&gt;</code> sugiere opciones; <code>&lt;output&gt;</code> muestra un resultado; <code>&lt;progress&gt;</code> indica avance y <code>&lt;meter&gt;</code> una medida dentro de un rango.</p>
+        </article>
+
+        <article class="reference-card" data-search="html atributos globales class id title lang hidden data aria-label tabindex contenteditable draggable role">
+          <span class="reference-tag">HTML · ATRIBUTOS</span>
+          <h3>Atributos que aparecen en muchas etiquetas</h3>
+          <p>Los atributos van dentro de la etiqueta de apertura. Sepáralos con espacios, no con comas.</p>
+          <pre><code>&lt;section id="contacto"
+         class="panel destacado"
+         lang="es"
+         data-seccion="formulario"
+         aria-labelledby="titulo-contacto"&gt;
+  &lt;h2 id="titulo-contacto"&gt;Contacto&lt;/h2&gt;
+&lt;/section&gt;</code></pre>
+          <p><code>id</code> identifica un elemento único; <code>class</code> puede repetirse; <code>title</code> aporta información adicional; <code>hidden</code> oculta; <code>data-*</code> guarda datos propios. <code>aria-*</code> mejora la accesibilidad cuando HTML no basta. Usa <code>tabindex</code> con cuidado y no añadas <code>role</code> si ya existe una etiqueta semántica adecuada.</p>
+        </article>
+
+        <article class="reference-card" data-search="html elementos vacios void sin cierre br hr img input meta link source area col embed track wbr">
+          <span class="reference-tag">HTML · ELEMENTOS SIN CIERRE</span>
+          <h3>Etiquetas vacías: no llevan etiqueta final</h3>
+          <p>Estos elementos no pueden contener texto ni otras etiquetas. En HTML no necesitan una barra de cierre.</p>
+          <pre><code>&lt;img src="foto.jpg" alt="Una foto"&gt;
+&lt;input type="text" name="nombre"&gt;
+&lt;br&gt;
+&lt;hr&gt;
+&lt;meta charset="UTF-8"&gt;
+&lt;link rel="stylesheet" href="estilos.css"&gt;</code></pre>
+          <p>Otros elementos vacíos: <code>&lt;area&gt;</code>, <code>&lt;base&gt;</code>, <code>&lt;col&gt;</code>, <code>&lt;embed&gt;</code>, <code>&lt;source&gt;</code>, <code>&lt;track&gt;</code> y <code>&lt;wbr&gt;</code>. No confundas estos con elementos normales como <code>&lt;li&gt;</code>, <code>&lt;p&gt;</code> o <code>&lt;td&gt;</code>, que sí necesitan cierre.</p>
+        </article>
+
+        <article class="reference-card" data-search="html etiquetas details summary dialog template slot interactive">
+          <span class="reference-tag">HTML · INTERACTIVIDAD</span>
+          <h3>Acordeones y componentes</h3>
+          <p><code>&lt;details&gt;</code> crea un panel desplegable sin JavaScript. <code>&lt;summary&gt;</code> es el control visible que lo abre.</p>
+          <pre><code>&lt;details&gt;
+  &lt;summary&gt;¿Qué es CSS?&lt;/summary&gt;
+  &lt;p&gt;El lenguaje que define el aspecto visual.&lt;/p&gt;
+&lt;/details&gt;</code></pre>
+          <p><code>&lt;dialog&gt;</code> representa un diálogo; para abrirlo como modal se controla con JavaScript. <code>&lt;template&gt;</code> guarda HTML inerte que se clona con JavaScript. <code>&lt;slot&gt;</code> es un punto de inserción para Web Components.</p>
+        </article>
+
+        <article class="reference-card" data-search="html etiquetas obsoletas center font marquee blink bgsound no usar deprecated">
+          <span class="reference-tag">HTML · QUÉ EVITAR</span>
+          <h3>No uses etiquetas antiguas para dar estilo</h3>
+          <p>Etiquetas como <code>&lt;center&gt;</code>, <code>&lt;font&gt;</code> y <code>&lt;marquee&gt;</code> están obsoletas o no forman parte del HTML moderno. Separa contenido y presentación: HTML para significado, CSS para aspecto.</p>
+          <pre><code>&lt;!-- Evita --&gt;
+&lt;font color="red"&gt;Aviso&lt;/font&gt;
+
+&lt;!-- Mejor --&gt;
+&lt;p class="aviso"&gt;Aviso&lt;/p&gt;
+
+/* En un archivo CSS */
+.aviso { color: red; }</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html comentarios entidades caracteres especiales amp lt gt copy nbsp comillas">
+          <span class="reference-tag">HTML · COMENTARIOS Y CARACTERES</span>
+          <h3>Escribir notas y mostrar símbolos</h3>
+          <p>Los comentarios no aparecen en la página, pero sí se pueden leer en el código fuente. No pongas contraseñas ni datos privados en ellos.</p>
+          <pre><code>&lt;!-- Nota para quien edita el HTML --&gt;
+&lt;p&gt;Pan, leche &amp;amp; huevos&lt;/p&gt;
+&lt;p&gt;La etiqueta se escribe como &amp;lt;p&amp;gt;&lt;/p&gt;
+&lt;p&gt;Copyright &amp;amp;copy; 2026&lt;/p&gt;
+&lt;p&gt;Espacio no separable: &amp;amp;nbsp;&lt;/p&gt;</code></pre>
+          <p>Entidades comunes: <code>&amp;amp;</code> muestra &amp;, <code>&amp;lt;</code> muestra &lt;, <code>&amp;gt;</code> muestra &gt;, <code>&amp;quot;</code> muestra comillas y <code>&amp;copy;</code> muestra ©. En texto introducido por usuarios, evita insertarlo como HTML sin sanitizar.</p>
+        </article>
+
+        <article class="reference-card" data-search="html plantilla semantica pagina completa header nav main article section footer ejemplo">
+          <span class="reference-tag">HTML · PÁGINA SEMÁNTICA</span>
+          <h3>Combinar las etiquetas principales</h3>
+          <p>Una estructura clara ayuda a organizar el código, navegar con teclado y entender la página con lectores de pantalla.</p>
+          <pre><code>&lt;body&gt;
+  &lt;header&gt;
+    &lt;a href="/"&gt;Mi sitio&lt;/a&gt;
+    &lt;nav aria-label="Principal"&gt;
+      &lt;a href="/recetas"&gt;Recetas&lt;/a&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+  &lt;main&gt;
+    &lt;article&gt;
+      &lt;h1&gt;Tortilla de patatas&lt;/h1&gt;
+      &lt;section aria-labelledby="ingredientes"&gt;
+        &lt;h2 id="ingredientes"&gt;Ingredientes&lt;/h2&gt;
+        &lt;ul&gt;&lt;li&gt;Patatas&lt;/li&gt;&lt;/ul&gt;
+      &lt;/section&gt;
+    &lt;/article&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;© Mi sitio&lt;/footer&gt;
+&lt;/body&gt;</code></pre>
+          <p>Procura tener un <code>&lt;main&gt;</code> principal por página, encabezados con jerarquía lógica y regiones con nombres accesibles cuando haya más de una.</p>
+        </article>
+
+        <article class="reference-card" data-search="html menu menuitem ul lista acciones toolbar li">
+          <span class="reference-tag">HTML · MENÚS Y NAVEGACIÓN</span>
+          <h3>Hacer un menú de enlaces</h3>
+          <p>La navegación del sitio suele ser una lista de enlaces dentro de <code>&lt;nav&gt;</code>. No uses una lista de comandos interactivos como navegación si no corresponde.</p>
+          <pre><code>&lt;nav aria-label="Secciones"&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="index.html"&gt;Inicio&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="recetas.html"&gt;Recetas&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="contacto.html"&gt;Contacto&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;</code></pre>
+          <p><code>&lt;menu&gt;</code> representa una lista de comandos o elementos; también contiene elementos <code>&lt;li&gt;</code>. Para un menú normal de enlaces, <code>&lt;nav&gt;</code> con <code>&lt;ul&gt;</code> resulta familiar y claro.</p>
+        </article>
+
+        <article class="reference-card" data-search="html select option optgroup datalist lista desplegable opciones">
+          <span class="reference-tag">HTML · OPCIONES DE FORMULARIO</span>
+          <h3>Agrupar opciones y sugerir valores</h3>
+          <p><code>&lt;select&gt;</code> obliga a elegir de una lista; <code>&lt;datalist&gt;</code> sugiere valores pero permite escribir otros.</p>
+          <pre><code>&lt;label for="zona"&gt;Zona&lt;/label&gt;
+&lt;select id="zona" name="zona"&gt;
+  &lt;option value=""&gt;Elige una zona&lt;/option&gt;
+  &lt;optgroup label="Norte"&gt;
+    &lt;option value="galicia"&gt;Galicia&lt;/option&gt;
+    &lt;option value="asturias"&gt;Asturias&lt;/option&gt;
+  &lt;/optgroup&gt;
+&lt;/select&gt;
+
+&lt;label for="fruta"&gt;Fruta&lt;/label&gt;
+&lt;input id="fruta" name="fruta" list="frutas"&gt;
+&lt;datalist id="frutas"&gt;
+  &lt;option value="Manzana"&gt;
+  &lt;option value="Pera"&gt;
+&lt;/datalist&gt;</code></pre>
+          <p>El texto visible de una opción no siempre es el dato enviado: <code>value</code> define el valor que viaja con el formulario.</p>
+        </article>
+
+        <article class="reference-card" data-search="html radio checkbox botones opcion grupo name checked label">
+          <span class="reference-tag">HTML · RADIO Y CHECKBOX</span>
+          <h3>Elegir una opción o varias</h3>
+          <p>Los radios con el mismo <code>name</code> forman un grupo donde se elige uno. Cada checkbox es independiente y permite marcar varias opciones.</p>
+          <pre><code>&lt;fieldset&gt;
+  &lt;legend&gt;Tamaño&lt;/legend&gt;
+  &lt;label&gt;
+    &lt;input type="radio" name="tamano" value="S"&gt;
+    Pequeño
+  &lt;/label&gt;
+  &lt;label&gt;
+    &lt;input type="radio" name="tamano" value="L"&gt;
+    Grande
+  &lt;/label&gt;
+&lt;/fieldset&gt;
+
+&lt;label&gt;
+  &lt;input type="checkbox" name="terminos" required&gt;
+  Acepto los términos
+&lt;/label&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html formulario validacion minlength maxlength min max step pattern autocomplete readonly disabled required">
+          <span class="reference-tag">HTML · VALIDACIÓN DE FORMULARIOS</span>
+          <h3>Validar antes de enviar</h3>
+          <p>Los atributos de validación ayudan al navegador y a la persona usuaria, pero un servidor debe volver a validar los datos que recibe.</p>
+          <pre><code>&lt;label for="usuario"&gt;Usuario&lt;/label&gt;
+&lt;input id="usuario" name="usuario"
+       required minlength="3" maxlength="20"
+       autocomplete="username"&gt;
+
+&lt;label for="cantidad"&gt;Cantidad&lt;/label&gt;
+&lt;input id="cantidad" name="cantidad"
+       type="number" min="1" max="10" step="1"&gt;
+
+&lt;label for="codigo"&gt;Código postal&lt;/label&gt;
+&lt;input id="codigo" name="codigo"
+       pattern="[0-9]{5}" inputmode="numeric"&gt;</code></pre>
+          <p><code>required</code>, <code>minlength</code>, <code>maxlength</code>, <code>min</code>, <code>max</code>, <code>step</code>, <code>pattern</code> y <code>autocomplete</code> tienen propósitos distintos. <code>readonly</code> se envía, <code>disabled</code> normalmente no.</p>
+        </article>
+
+        <article class="reference-card" data-search="html accesibilidad lector pantalla alt label contraste lang keyboard aria-labelledby">
+          <span class="reference-tag">HTML · ACCESIBILIDAD</span>
+          <h3>Hacer que el contenido sea usable por más personas</h3>
+          <p>Empieza con HTML semántico y controles nativos. No dependas solo del color, del ratón ni del texto del placeholder para explicar un campo.</p>
+          <pre><code>&lt;html lang="es"&gt;
+&lt;label for="correo"&gt;Correo electrónico&lt;/label&gt;
+&lt;input id="correo" name="correo" type="email"
+       autocomplete="email" required&gt;
+
+&lt;img src="perfil.jpg"
+     alt="Retrato de Ana"&gt;
+
+&lt;button type="button"&gt;Abrir menú&lt;/button&gt;</code></pre>
+          <p>Escribe etiquetas claras, texto alternativo útil, encabezados ordenados y nombres accesibles para navegación. Usa ARIA solo cuando el HTML nativo no expresa el comportamiento que necesitas.</p>
+        </article>
+
+        <article class="reference-card" data-search="html seo meta description viewport title canonical favicon robots">
+          <span class="reference-tag">HTML · METADATOS Y SEO BÁSICO</span>
+          <h3>Describir la página en el head</h3>
+          <p>Los metadatos describen el documento y configuran el navegador. El contenido de la página debe seguir siendo útil y comprensible por sí mismo.</p>
+          <pre><code>&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport"
+        content="width=device-width, initial-scale=1"&gt;
+  &lt;title&gt;Recetas fáciles | Mi cocina&lt;/title&gt;
+  &lt;meta name="description"
+        content="Recetas claras para cocinar en casa."&gt;
+  &lt;link rel="icon" href="/favicon.ico"&gt;
+  &lt;link rel="canonical"
+        href="https://ejemplo.es/recetas"&gt;
+&lt;/head&gt;</code></pre>
+          <p>Usa un título descriptivo y distinto por página. La descripción puede resumir el contenido; no garantiza que un buscador la muestre literalmente.</p>
+        </article>
+
+        <article class="reference-card" data-search="html rutas relativas absolutas ../ directorio archivos href src">
+          <span class="reference-tag">HTML · RUTAS A ARCHIVOS</span>
+          <h3>Enlazar imágenes, páginas y carpetas</h3>
+          <p>Una ruta relativa se calcula desde el archivo actual; una ruta absoluta del sitio empieza normalmente por <code>/</code>.</p>
+          <pre><code>&lt;!-- Archivo junto a esta página --&gt;
+&lt;img src="foto.jpg" alt="Paisaje"&gt;
+
+&lt;!-- Archivo dentro de una carpeta --&gt;
+&lt;img src="imagenes/foto.jpg" alt="Paisaje"&gt;
+
+&lt;!-- Subir una carpeta y entrar en otra --&gt;
+&lt;a href="../contacto/index.html"&gt;Contacto&lt;/a&gt;
+
+&lt;!-- Ruta desde la raíz del sitio --&gt;
+&lt;link rel="stylesheet" href="/css/estilo.css"&gt;</code></pre>
+          <p>Comprueba las mayúsculas y minúsculas del nombre y la extensión. Evita rutas locales de tu ordenador, como <code>C:\Users\...</code>, porque no funcionarán al publicar la web.</p>
+        </article>
+
+        <article class="reference-card" data-search="html script defer async type module noscript javascript cargar">
+          <span class="reference-tag">HTML · CARGAR JAVASCRIPT</span>
+          <h3>Elegir cómo se ejecuta un script</h3>
+          <p>Colocar scripts con atributos correctos evita bloquear el análisis del documento y ayuda a ordenar las dependencias.</p>
+          <pre><code>&lt;!-- Ejecuta después de analizar el HTML --&gt;
+&lt;script src="app.js" defer&gt;&lt;/script&gt;
+
+&lt;!-- Módulo: defer por defecto, con import/export --&gt;
+&lt;script type="module" src="app.js"&gt;&lt;/script&gt;
+
+&lt;noscript&gt;
+  Activa JavaScript para usar esta función.
+&lt;/noscript&gt;</code></pre>
+          <p><code>async</code> descarga en paralelo y ejecuta al terminar, sin garantizar el orden. Para varios scripts dependientes, <code>defer</code> suele ser más predecible. Los módulos pueden usar <code>import</code> y <code>export</code>.</p>
+        </article>
+        <article class="reference-card" data-search="html doctype html etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Declaración <code>&lt;!doctype html&gt;</code></h3>
+          <p>Declara que el documento usa HTML moderno. Debe ser la primera línea del archivo.</p>
+          <pre><code>&lt;!doctype html&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html abbr etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;abbr&gt;</code></h3>
+          <p>Marca una abreviatura. title puede proporcionar su forma completa, aunque no debe ser la única forma de entender el texto.</p>
+          <pre><code>&lt;p&gt;&lt;abbr title=&quot;HyperText Markup Language&quot;&gt;HTML&lt;/abbr&gt; estructura el contenido.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html address etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;address&gt;</code></h3>
+          <p>Indica información de contacto del autor o responsable del contenido que lo contiene.</p>
+          <pre><code>&lt;address&gt;&lt;a href=&quot;mailto:hola@ejemplo.es&quot;&gt;hola@ejemplo.es&lt;/a&gt;&lt;/address&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html article etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;article&gt;</code></h3>
+          <p>Representa una pieza independiente, como una noticia, receta o publicación.</p>
+          <pre><code>&lt;article&gt;
+  &lt;h2&gt;Una receta&lt;/h2&gt;
+  &lt;p&gt;Contenido que se entiende por s&#237; mismo.&lt;/p&gt;
+&lt;/article&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html aside etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;aside&gt;</code></h3>
+          <p>Contiene información complementaria relacionada con el contenido principal.</p>
+          <pre><code>&lt;aside&gt;
+  &lt;h2&gt;Consejo&lt;/h2&gt;
+  &lt;p&gt;Informaci&#243;n complementaria.&lt;/p&gt;
+&lt;/aside&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html b etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;b&gt;</code></h3>
+          <p>Llama la atención sobre texto sin añadir importancia extra, por ejemplo una palabra clave.</p>
+          <pre><code>&lt;p&gt;Busca la palabra clave &lt;b&gt;HTML&lt;/b&gt; en el glosario.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html base etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;base&gt;</code></h3>
+          <p>Establece la URL base para rutas relativas. Solo puede haber un elemento base y afecta a todos los enlaces relativos.</p>
+          <pre><code>&lt;base href=&quot;https://ejemplo.es/&quot;&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html bdi etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;bdi&gt;</code></h3>
+          <p>Aísla un fragmento cuyo orden de escritura puede ser distinto al texto que lo rodea.</p>
+          <pre><code>&lt;p&gt;Usuario: &lt;bdi&gt;ليلى&lt;/bdi&gt; (en l&#237;nea)&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html bdo etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;bdo&gt;</code></h3>
+          <p>Fuerza la dirección de escritura con dir, por ejemplo rtl para derecha a izquierda.</p>
+          <pre><code>&lt;p&gt;&lt;bdo dir=&quot;rtl&quot;&gt;Texto de derecha a izquierda&lt;/bdo&gt;&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html blockquote etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;blockquote&gt;</code></h3>
+          <p>Marca una cita extensa procedente de otra fuente. cite puede guardar la URL de origen; añade una atribución visible si es necesaria.</p>
+          <pre><code>&lt;blockquote cite=&quot;https://ejemplo.es/fuente&quot;&gt;
+  &lt;p&gt;Una cita extensa que conserva su sentido fuera del texto original.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;— Nombre de la fuente&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html body etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;body&gt;</code></h3>
+          <p>Contiene el contenido visible e interactivo del documento.</p>
+          <pre><code>&lt;body&gt;
+  &lt;main&gt;&lt;h1&gt;Contenido principal&lt;/h1&gt;&lt;/main&gt;
+&lt;/body&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html br etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;br&gt;</code></h3>
+          <p>Inserta un salto de línea dentro de texto donde la separación forma parte del contenido, como una dirección postal.</p>
+          <pre><code>&lt;p&gt;Calle Mayor, 12&lt;br&gt;28001 Madrid&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html cite etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;cite&gt;</code></h3>
+          <p>Identifica el título de una obra citada, no el nombre de la persona autora.</p>
+          <pre><code>&lt;p&gt;Estoy leyendo &lt;cite&gt;El principito&lt;/cite&gt;.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html code etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;code&gt;</code></h3>
+          <p>Marca un fragmento de código de computadora; para un bloque preformateado, usa pre code.</p>
+          <pre><code>&lt;p&gt;Escribe &lt;code&gt;console.log(&quot;Hola&quot;)&lt;/code&gt; en JavaScript.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html data etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;data&gt;</code></h3>
+          <p>Vincula un texto visible con un valor legible por máquina mediante value.</p>
+          <pre><code>&lt;p&gt;Producto: &lt;data value=&quot;SKU-104&quot;&gt;Taza azul&lt;/data&gt;&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html del etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;del&gt;</code></h3>
+          <p>Marca contenido eliminado en una revisión. Puede incluir datetime y cite para explicar cuándo o por qué.</p>
+          <pre><code>&lt;p&gt;Precio: &lt;del datetime=&quot;2026-12-01&quot;&gt;20 €&lt;/del&gt; 18 €&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html dfn etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;dfn&gt;</code></h3>
+          <p>Marca el término que se está definiendo en su contexto.</p>
+          <pre><code>&lt;p&gt;&lt;dfn&gt;Responsive&lt;/dfn&gt; describe un dise&#241;o que se adapta al espacio disponible.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html div etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;div&gt;</code></h3>
+          <p>Contenedor genérico de bloque sin significado semántico propio; úsalo para agrupar contenido cuando no encaje una etiqueta semántica.</p>
+          <pre><code>&lt;div&gt;Texto de ejemplo&lt;/div&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html em etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;em&gt;</code></h3>
+          <p>Marca énfasis en una frase. Puede anidarse para aumentar el énfasis.</p>
+          <pre><code>&lt;p&gt;Es &lt;em&gt;muy importante&lt;/em&gt; revisar los datos.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html figcaption etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;figcaption&gt;</code></h3>
+          <p>Añade la leyenda de una figure. Debe estar dentro de su figure, como primer o último hijo.</p>
+          <pre><code>&lt;figure&gt;
+  &lt;img src=&quot;mapa.png&quot; alt=&quot;Mapa de las regiones&quot;&gt;
+  &lt;figcaption&gt;Regiones del norte&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html figure etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;figure&gt;</code></h3>
+          <p>Agrupa contenido autónomo, como una imagen, diagrama o ejemplo, que puede entenderse junto al documento.</p>
+          <pre><code>&lt;figure&gt;
+  &lt;img src=&quot;plato.jpg&quot; alt=&quot;Tortilla servida en un plato&quot;&gt;
+  &lt;figcaption&gt;Tortilla de patatas casera&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html footer etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;footer&gt;</code></h3>
+          <p>Representa el pie de una página o sección: autoría, enlaces o información relacionada.</p>
+          <pre><code>&lt;footer&gt;&lt;p&gt;&#169; Mi sitio&lt;/p&gt;&lt;/footer&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html h1 etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;h1&gt;</code></h3>
+          <p>Encabezado de nivel 1: expresa el título principal de esta página o contenido.</p>
+          <pre><code>&lt;h1&gt;T&#237;tulo principal de la p&#225;gina&lt;/h1&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html h2 etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;h2&gt;</code></h3>
+          <p>Encabezado de nivel 2: introduce una sección dentro del contenido.</p>
+          <pre><code>&lt;h2&gt;Nombre de una secci&#243;n&lt;/h2&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html h3 etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;h3&gt;</code></h3>
+          <p>Encabezado de nivel 3: introduce un apartado dentro de una sección h2.</p>
+          <pre><code>&lt;h3&gt;Nombre de un apartado&lt;/h3&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html h4 etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;h4&gt;</code></h3>
+          <p>Encabezado de nivel 4: subdivide un apartado h3 cuando la estructura realmente lo necesita.</p>
+          <pre><code>&lt;h4&gt;Subapartado&lt;/h4&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html h5 etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;h5&gt;</code></h3>
+          <p>Encabezado de nivel 5: nivel profundo de la jerarquía; rara vez hace falta en páginas sencillas.</p>
+          <pre><code>&lt;h5&gt;Encabezado de nivel cinco&lt;/h5&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html h6 etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;h6&gt;</code></h3>
+          <p>Encabezado de nivel 6: último nivel disponible; no lo elijas solo por su tamaño visual.</p>
+          <pre><code>&lt;h6&gt;Encabezado de nivel seis&lt;/h6&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html head etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;head&gt;</code></h3>
+          <p>Contiene metadatos y enlaces a recursos; no contiene el contenido que se muestra en la página.</p>
+          <pre><code>&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;title&gt;Mi p&#225;gina&lt;/title&gt;
+&lt;/head&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html header etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;header&gt;</code></h3>
+          <p>Representa la cabecera de una página o sección; suele contener título, logo o navegación.</p>
+          <pre><code>&lt;header&gt;
+  &lt;a href=&quot;/&quot;&gt;Mi sitio&lt;/a&gt;
+&lt;/header&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html hgroup etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;hgroup&gt;</code></h3>
+          <p>Agrupa un encabezado con un subtítulo o texto secundario asociado.</p>
+          <pre><code>&lt;hgroup&gt;
+  &lt;h1&gt;El rinc&#243;n de las recetas&lt;/h1&gt;
+  &lt;p&gt;Ideas sencillas para cada d&#237;a&lt;/p&gt;
+&lt;/hgroup&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html hr etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;hr&gt;</code></h3>
+          <p>Marca un cambio temático entre párrafos; su aspecto horizontal se puede cambiar con CSS.</p>
+          <pre><code>&lt;p&gt;Fin del primer tema.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Comienza otro tema.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html html etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;html&gt;</code></h3>
+          <p>Es la raíz que contiene el documento completo. El atributo lang identifica el idioma principal.</p>
+          <pre><code>&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+  &lt;head&gt;&lt;title&gt;Mi p&#225;gina&lt;/title&gt;&lt;/head&gt;
+  &lt;body&gt;&lt;main&gt;Contenido&lt;/main&gt;&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html i etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;i&gt;</code></h3>
+          <p>Marca una voz o término distinto, como una palabra técnica o extranjera; no es la opción general para cursiva.</p>
+          <pre><code>&lt;p&gt;La palabra &lt;i lang=&quot;en&quot;&gt;feedback&lt;/i&gt; se usa en muchos equipos.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html ins etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;ins&gt;</code></h3>
+          <p>Marca contenido añadido en una revisión. Puede incluir datetime y cite.</p>
+          <pre><code>&lt;p&gt;Entrega prevista: &lt;ins datetime=&quot;2026-12-09&quot;&gt;9 de diciembre&lt;/ins&gt;&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html kbd etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;kbd&gt;</code></h3>
+          <p>Representa una entrada de teclado o comando introducido por la persona usuaria.</p>
+          <pre><code>&lt;p&gt;Guarda el archivo con &lt;kbd&gt;Ctrl&lt;/kbd&gt; + &lt;kbd&gt;S&lt;/kbd&gt;.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html link etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;link&gt;</code></h3>
+          <p>Relaciona la página con un recurso externo, por ejemplo una hoja de estilos o un favicon.</p>
+          <pre><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;estilos.css&quot;&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html main etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;main&gt;</code></h3>
+          <p>Contiene el contenido principal y único de la página, excluyendo cabeceras, menús y pies repetidos.</p>
+          <pre><code>&lt;main&gt;
+  &lt;h1&gt;Contenido principal&lt;/h1&gt;
+  &lt;p&gt;Informaci&#243;n &#250;nica de esta p&#225;gina.&lt;/p&gt;
+&lt;/main&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html mark etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;mark&gt;</code></h3>
+          <p>Resalta texto relevante en el contexto actual, como el resultado de una búsqueda.</p>
+          <pre><code>&lt;p&gt;Resultado para: &lt;mark&gt;tabla&lt;/mark&gt;&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html meta etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;meta&gt;</code></h3>
+          <p>Proporciona metadatos como codificación, viewport o descripción; es un elemento vacío.</p>
+          <pre><code>&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html nav etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;nav&gt;</code></h3>
+          <p>Agrupa enlaces principales de navegación. Nómbralo con aria-label si hay más de un bloque de navegación.</p>
+          <pre><code>&lt;nav aria-label=&quot;Secciones&quot;&gt;
+  &lt;a href=&quot;/inicio&quot;&gt;Inicio&lt;/a&gt;
+  &lt;a href=&quot;/contacto&quot;&gt;Contacto&lt;/a&gt;
+&lt;/nav&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html noscript etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;noscript&gt;</code></h3>
+          <p>Muestra contenido alternativo cuando JavaScript está desactivado o no disponible.</p>
+          <pre><code>&lt;noscript&gt;Activa JavaScript para usar esta funci&#243;n.&lt;/noscript&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html p etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;p&gt;</code></h3>
+          <p>Agrupa una idea o párrafo de texto. Usa CSS para controlar separación y apariencia, no varios br seguidos.</p>
+          <pre><code>&lt;p&gt;Este es un p&#225;rrafo. Puede contener texto y etiquetas en l&#237;nea.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html pre etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;pre&gt;</code></h3>
+          <p>Conserva espacios y saltos de línea, útil para poesía o código. Para código fuente, combínalo con code.</p>
+          <pre><code>&lt;pre&gt;Primera l&#237;nea
+    Segunda l&#237;nea con espacios&lt;/pre&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html q etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;q&gt;</code></h3>
+          <p>Marca una cita breve dentro de una frase. El navegador suele añadir comillas automáticamente.</p>
+          <pre><code>&lt;p&gt;La autora explica que &lt;q&gt;cada paso cuenta&lt;/q&gt; en el proceso.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html rp etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;rp&gt;</code></h3>
+          <p>Proporciona caracteres de respaldo alrededor de una anotación ruby para navegadores sin soporte.</p>
+          <pre><code>&lt;ruby&gt;漢&lt;rp&gt;(&lt;/rp&gt;&lt;rt&gt;kan&lt;/rt&gt;&lt;rp&gt;)&lt;/rp&gt;&lt;/ruby&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html rt etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;rt&gt;</code></h3>
+          <p>Contiene la anotación de pronunciación dentro de ruby.</p>
+          <pre><code>&lt;ruby&gt;漢&lt;rp&gt;(&lt;/rp&gt;&lt;rt&gt;kan&lt;/rt&gt;&lt;rp&gt;)&lt;/rp&gt;&lt;/ruby&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html ruby etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;ruby&gt;</code></h3>
+          <p>Agrupa una anotación de pronunciación; rt contiene la anotación y rp ofrece paréntesis de respaldo.</p>
+          <pre><code>&lt;ruby&gt;漢&lt;rp&gt;(&lt;/rp&gt;&lt;rt&gt;kan&lt;/rt&gt;&lt;rp&gt;)&lt;/rp&gt;&lt;/ruby&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html s etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;s&gt;</code></h3>
+          <p>Indica que algo ya no es exacto o relevante, sin expresar que se haya editado el documento.</p>
+          <pre><code>&lt;p&gt;&lt;s&gt;Inscripci&#243;n abierta hasta junio&lt;/s&gt; Inscripci&#243;n cerrada.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html samp etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;samp&gt;</code></h3>
+          <p>Representa una salida producida por un programa.</p>
+          <pre><code>&lt;p&gt;Respuesta del programa: &lt;samp&gt;Archivo guardado&lt;/samp&gt;&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html script etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;script&gt;</code></h3>
+          <p>Carga o contiene JavaScript. Con defer, un archivo clásico se ejecuta después de analizar el HTML.</p>
+          <pre><code>&lt;script src=&quot;app.js&quot; defer&gt;&lt;/script&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html search etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;search&gt;</code></h3>
+          <p>Agrupa controles o contenido dedicado a una búsqueda.</p>
+          <pre><code>&lt;search&gt;
+  &lt;form role=&quot;search&quot;&gt;
+    &lt;label for=&quot;buscar&quot;&gt;Buscar&lt;/label&gt;
+    &lt;input id=&quot;buscar&quot; type=&quot;search&quot;&gt;
+  &lt;/form&gt;
+&lt;/search&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html section etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;section&gt;</code></h3>
+          <p>Agrupa contenido de un mismo tema. Normalmente debe tener un encabezado que lo describa.</p>
+          <pre><code>&lt;section aria-labelledby=&quot;ingredientes&quot;&gt;
+  &lt;h2 id=&quot;ingredientes&quot;&gt;Ingredientes&lt;/h2&gt;
+  &lt;p&gt;Contenido relacionado.&lt;/p&gt;
+&lt;/section&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html small etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;small&gt;</code></h3>
+          <p>Representa letra pequeña o comentarios secundarios, como condiciones o derechos de autor.</p>
+          <pre><code>&lt;p&gt;Precio: 12 € &lt;small&gt;Impuestos incluidos&lt;/small&gt;&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html span etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;span&gt;</code></h3>
+          <p>Contenedor genérico en línea para marcar una parte pequeña del texto sin crear una sección nueva.</p>
+          <pre><code>&lt;p&gt;Precio: &lt;span class=&quot;precio&quot;&gt;12 €&lt;/span&gt;&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html strong etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;strong&gt;</code></h3>
+          <p>Indica que un fragmento tiene gran importancia, seriedad o urgencia; no se usa solo para ponerlo en negrita.</p>
+          <pre><code>&lt;p&gt;&lt;strong&gt;Alerta:&lt;/strong&gt; guarda una copia antes de continuar.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html style etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;style&gt;</code></h3>
+          <p>Incluye reglas CSS en el documento. Para sitios con varias páginas, suele ser mejor una hoja externa.</p>
+          <pre><code>&lt;style&gt;
+  .aviso { color: firebrick; }
+&lt;/style&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html sub etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;sub&gt;</code></h3>
+          <p>Muestra subíndice, por ejemplo una fórmula química.</p>
+          <pre><code>&lt;p&gt;F&#243;rmula del agua: H&lt;sub&gt;2&lt;/sub&gt;O&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html sup etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;sup&gt;</code></h3>
+          <p>Muestra superíndice, por ejemplo una potencia o nota de referencia.</p>
+          <pre><code>&lt;p&gt;Dos al cuadrado: 2&lt;sup&gt;2&lt;/sup&gt; = 4&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html time etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;time&gt;</code></h3>
+          <p>Representa una fecha u hora; datetime proporciona un valor legible por máquina.</p>
+          <pre><code>&lt;p&gt;Publicado el &lt;time datetime=&quot;2026-12-09&quot;&gt;9 de diciembre de 2026&lt;/time&gt;.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html title etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;title&gt;</code></h3>
+          <p>Define el nombre de la pestaña, los marcadores y el título habitual en resultados de búsqueda.</p>
+          <pre><code>&lt;title&gt;Recetas f&#225;ciles | Mi cocina&lt;/title&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html u etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;u&gt;</code></h3>
+          <p>Marca una anotación no textual, como una palabra mal escrita; evita que parezca un enlace si no lo es.</p>
+          <pre><code>&lt;p&gt;Revisa la palabra &lt;u&gt;escrita&lt;/u&gt; en el documento.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html var etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;var&gt;</code></h3>
+          <p>Representa el nombre de una variable en una expresión o código.</p>
+          <pre><code>&lt;p&gt;El &#225;rea se calcula como &lt;var&gt;base&lt;/var&gt; &#215; &lt;var&gt;altura&lt;/var&gt;.&lt;/p&gt;</code></pre>
+        </article>
+
+        <article class="reference-card" data-search="html wbr etiqueta estructura ejemplo">
+          <span class="reference-tag">HTML · ELEMENTO</span>
+          <h3>Etiqueta <code>&lt;wbr&gt;</code></h3>
+          <p>Marca un punto opcional donde el navegador puede partir una palabra larga si no cabe.</p>
+          <pre><code>&lt;p&gt;Una-palabra-muy-larga&lt;wbr&gt;puede-partirse-aqu&#237;&lt;/p&gt;</code></pre>
+        </article>
+      </div>
+      <p class="no-results" id="no-results" hidden>No hay ejemplos relacionados. Prueba con otra búsqueda o borra el texto.</p>
+    </section>
+  </main>
+  <footer class="reference-footer">
+    <p>Chuleta web: consulta los ejemplos, pruébalos y adáptalos a tu proyecto.</p>
+    <a href="#top">Volver arriba ↑</a>
+  </footer>
+</body>
 </html>

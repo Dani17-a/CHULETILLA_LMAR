@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#161c20"/><stop offset=".56" stop-color="#4a322b"/><stop offset="1" stop-color="#131816"/></linearGradient><radialGradient id="moon"><stop stop-color="#ddbd79" stop-opacity=".6"/><stop offset="1" stop-color="#ddbd79" stop-opacity="0"/></radialGradient></defs>
+  <path fill="url(#bg)" d="M0 0h1200v800H0z"/><circle cx="725" cy="290" r="290" fill="url(#moon)"/><circle cx="725" cy="290" r="150" fill="none" stroke="#e2c77e" stroke-opacity=".7" stroke-width="3"/>
+  <path fill="#111514" d="m0 692 150-137 132 77 154-155 103 96 163-253 156 214 128-129 158 134 126-67v328H0z"/>
+  <path fill="#222321" d="M507 700q-3-244 72-321l-85-115 21-18 113 88 95-111 21 19-63 136q92 98 97 322z"/>
+  <path fill="#101312" d="m535 425-105-97 16-18 127 82m117-33 143-82 13 22-133 115"/>
+  <path fill="none" stroke="#cdaa5d" stroke-width="9" d="M584 408 664 224l71 183"/><circle cx="660" cy="401" r="12" fill="#e0c578"/>
+</svg>
