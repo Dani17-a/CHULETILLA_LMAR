@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plantillas rápidas de HTML, CSS y JavaScript listas para copiar, pegar y adaptar.">
+  <title>Guías rápidas | Chuleta web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="reference-page">
+  <header class="reference-header" id="top">
+    <a class="reference-brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>CHULETA WEB<small>HTML · CSS · JAVASCRIPT</small></span></a>
+    <nav class="reference-nav" aria-label="Guías de consulta">
+      <a href="index.html">HTML</a>
+      <a href="css.html">CSS</a>
+      <a href="javascript.html">JavaScript</a>
+      <a href="guias-rapidas.html" aria-current="page">Guías rápidas</a>
+    </nav>
+  </header>
+  <main>
+    <section class="reference-hero">
+      <div class="reference-wrap">
+        <p class="eyebrow">04 / PLANTILLAS LISTAS PARA USAR</p>
+        <h1>COPIA, PEGA Y <em>ADAPTA.</em></h1>
+        <p class="reference-intro">Elige una plantilla, copia el código y cambia los textos de ejemplo por los tuyos. Busca por tarea y encontrarás bloques sencillos para reutilizar.</p>
+        <form class="reference-search" role="search">
+          <label class="visually-hidden" for="topic-search">Buscar una guía rápida</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="topic-search" type="search" placeholder="Prueba: tabla, menú, float, formulario, modal..." autocomplete="off">
+          <button type="submit">BUSCAR</button>
+        </form>
+        <p class="search-hint">Prueba: <button type="button" class="search-suggestion" data-query="tabla">tabla</button>, <button type="button" class="search-suggestion" data-query="formulario">formulario</button>, <button type="button" class="search-suggestion" data-query="grid">cuadrícula</button>, <button type="button" class="search-suggestion" data-query="float">float</button>, <button type="button" class="search-suggestion" data-query="modal">modal</button>, <button type="button" class="search-suggestion" data-query="fetch">API</button>.</p>
+      </div>
+    </section>
+    <section class="reference-content reference-wrap" aria-labelledby="topics-title">
+      <div class="reference-section-heading">
+        <div>
+          <p class="eyebrow">FRAGMENTOS EDITABLES</p>
+          <h2 id="topics-title">PLANTILLAS <em>RÁPIDAS.</em></h2>
+        </div>
+        <p id="search-status" class="search-status" role="status" aria-live="polite">Mostrando todos los ejemplos.</p>
+      </div>
+      <div class="reference-grid" id="reference-grid">
+        <article class="reference-card" data-search="tabla html filas columnas encabezado caption th td elementos datos">
+          <span class="reference-tag">HTML · TABLA</span>
+          <h3>Tabla con filas y columnas</h3>
+          <p>Cambia los encabezados y datos. Para añadir elementos, duplica una fila <code>&lt;tr&gt;</code>; para añadir una columna, agrega una celda <code>&lt;th&gt;</code> y otra <code>&lt;td&gt;</code> en cada fila.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;table&gt;
+  &lt;caption&gt;Inventario&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th scope="col"&gt;Producto&lt;/th&gt;
+      &lt;th scope="col"&gt;Cantidad&lt;/th&gt;
+      &lt;th scope="col"&gt;Precio&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Cuaderno&lt;/td&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;3,50 €&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Lápiz&lt;/td&gt;
+      &lt;td&gt;30&lt;/td&gt;
+      &lt;td&gt;0,80 €&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;!-- Duplica este tr para añadir otra fila --&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="tabla css responsive movil adaptable scroll overflow">
+          <span class="reference-tag">CSS · TABLA RESPONSIVE</span>
+          <h3>Evitar que una tabla se rompa en móvil</h3>
+          <p>Envuelve la tabla con un contenedor. En pantallas estrechas, la tabla podrá desplazarse horizontalmente.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML + CSS</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;div class="tabla-scroll"&gt;
+  &lt;table&gt;
+    &lt;!-- Pega aquí thead y tbody --&gt;
+  &lt;/table&gt;
+&lt;/div&gt;
+
+&lt;style&gt;
+.tabla-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.tabla-scroll table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+}
+
+.tabla-scroll th,
+.tabla-scroll td {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+&lt;/style&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="lista html ol ul li numerada puntos viñetas elementos">
+          <span class="reference-tag">HTML · LISTAS</span>
+          <h3>Lista numerada o con puntos</h3>
+          <p>Usa <code>&lt;ol&gt;</code> para pasos en orden y <code>&lt;ul&gt;</code> para elementos sin orden. Duplica los <code>&lt;li&gt;</code> para añadir entradas.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;!-- Lista con números --&gt;
+&lt;ol&gt;
+  &lt;li&gt;Primer paso&lt;/li&gt;
+  &lt;li&gt;Segundo paso&lt;/li&gt;
+  &lt;li&gt;Tercer paso&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;!-- Lista con puntos --&gt;
+&lt;ul&gt;
+  &lt;li&gt;Primer elemento&lt;/li&gt;
+  &lt;li&gt;Segundo elemento&lt;/li&gt;
+  &lt;li&gt;Tercer elemento&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="formulario html contacto input label correo email mensaje textarea enviar">
+          <span class="reference-tag">HTML · FORMULARIO</span>
+          <h3>Formulario de contacto</h3>
+          <p>Los valores de <code>for</code> e <code>id</code> deben coincidir. <code>required</code> marca campos obligatorios.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;form action="/contacto" method="post"&gt;
+  &lt;label for="nombre"&gt;Nombre&lt;/label&gt;
+  &lt;input id="nombre" name="nombre"
+         autocomplete="name" required&gt;
+
+  &lt;label for="correo"&gt;Correo electrónico&lt;/label&gt;
+  &lt;input id="correo" name="correo"
+         type="email" autocomplete="email" required&gt;
+
+  &lt;label for="mensaje"&gt;Mensaje&lt;/label&gt;
+  &lt;textarea id="mensaje" name="mensaje"
+            rows="5" required&gt;&lt;/textarea&gt;
+
+  &lt;button type="submit"&gt;Enviar mensaje&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="cuadricula grid tarjetas cards html elementos">
+          <span class="reference-tag">HTML · TARJETAS</span>
+          <h3>Contenido para una cuadrícula</h3>
+          <p>Duplica el bloque <code>&lt;article&gt;</code> para crear tantas tarjetas como necesites; Grid las distribuirá automáticamente.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;section class="tarjetas"&gt;
+  &lt;article class="tarjeta"&gt;
+    &lt;h2&gt;Título 1&lt;/h2&gt;
+    &lt;p&gt;Descripción del primer elemento.&lt;/p&gt;
+  &lt;/article&gt;
+
+  &lt;article class="tarjeta"&gt;
+    &lt;h2&gt;Título 2&lt;/h2&gt;
+    &lt;p&gt;Descripción del segundo elemento.&lt;/p&gt;
+  &lt;/article&gt;
+
+  &lt;!-- Copia otro article para sumar una tarjeta --&gt;
+&lt;/section&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="grid css cuadricula columnas responsive movil tarjetas">
+          <span class="reference-tag">CSS · CUADRÍCULA RESPONSIVE</span>
+          <h3>Mostrar tarjetas en columnas</h3>
+          <p>El navegador crea tantas columnas como quepan con un ancho mínimo de 220 px y las apila en pantallas pequeñas.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>CSS</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>.tarjetas {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.tarjeta {
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+}</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="centrar contenido flexbox css vertical horizontal elemento">
+          <span class="reference-tag">CSS · CENTRAR CONTENIDO</span>
+          <h3>Centrar un elemento vertical y horizontalmente</h3>
+          <p>Aplica esta clase al contenedor que debe ocupar el espacio disponible.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>CSS</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>.contenedor {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="imagen html figure figcaption alt descripcion">
+          <span class="reference-tag">HTML · IMAGEN CON PIE</span>
+          <h3>Imagen con descripción</h3>
+          <p>Escribe en <code>alt</code> una descripción útil; deja <code>alt=""</code> si la imagen es solo decorativa.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;figure&gt;
+  &lt;img src="imagenes/paisaje.jpg"
+       alt="Montañas junto a un lago al amanecer"&gt;
+  &lt;figcaption&gt;
+    Paisaje del parque nacional.
+  &lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="javascript boton click evento contador interactivo">
+          <span class="reference-tag">JAVASCRIPT · BOTÓN</span>
+          <h3>Botón que cuenta los clics</h3>
+          <p>Coloca el script con <code>defer</code> o al final del <code>body</code>, para que el botón exista antes de buscarlo.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML + JAVASCRIPT</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;button id="contador" type="button"&gt;
+  Pulsado 0 veces
+&lt;/button&gt;
+
+&lt;script&gt;
+const boton = document.querySelector("#contador");
+let clics = 0;
+
+boton.addEventListener("click", () =&gt; {
+  clics += 1;
+  boton.textContent = `Pulsado ${clics} veces`;
+});
+&lt;/script&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="html documento plantilla pagina completa doctype head body meta css javascript">
+          <span class="reference-tag">HTML · PÁGINA COMPLETA</span>
+          <h3>Esqueleto listo para empezar una web</h3>
+          <p>Guarda el bloque como <code>index.html</code>. Cambia el título, conecta tu hoja CSS y enlaza el archivo JavaScript.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;!doctype html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport"
+        content="width=device-width, initial-scale=1"&gt;
+  &lt;title&gt;Mi página&lt;/title&gt;
+  &lt;link rel="stylesheet" href="styles.css"&gt;
+  &lt;script src="script.js" defer&gt;&lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;Cabecera&lt;/header&gt;
+  &lt;main&gt;
+    &lt;h1&gt;Título principal&lt;/h1&gt;
+    &lt;p&gt;Contenido de la página.&lt;/p&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;Pie de página&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="html navegacion menu nav enlaces ul li">
+          <span class="reference-tag">HTML · MENÚ DE NAVEGACIÓN</span>
+          <h3>Menú con enlaces a secciones</h3>
+          <p>Usa un enlace por destino. Los valores que empiezan por <code>#</code> llevan a una sección con ese mismo <code>id</code>.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;nav aria-label="Navegación principal"&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="#inicio"&gt;Inicio&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#servicios"&gt;Servicios&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#contacto"&gt;Contacto&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;
+
+&lt;main id="inicio"&gt;...&lt;/main&gt;
+&lt;section id="servicios"&gt;...&lt;/section&gt;
+&lt;footer id="contacto"&gt;...&lt;/footer&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="html enlace externo nueva pestaña target blank seguridad noopener noreferrer">
+          <span class="reference-tag">HTML · ENLACE EXTERNO</span>
+          <h3>Abrir una página en otra pestaña</h3>
+          <p><code>target="_blank"</code> abre otra pestaña. <code>rel="noopener noreferrer"</code> evita que la página abierta controle la de origen.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;a href="https://www.ejemplo.com"
+   target="_blank"
+   rel="noopener noreferrer"&gt;
+  Visitar la página de ejemplo
+&lt;/a&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="html acordeon detalles desplegable details summary">
+          <span class="reference-tag">HTML · ACORDEÓN</span>
+          <h3>Mostrar y ocultar una respuesta</h3>
+          <p><code>&lt;details&gt;</code> funciona sin JavaScript. Añade <code>open</code> si quieres que empiece desplegado.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;details&gt;
+  &lt;summary&gt;¿Cómo cambio el horario?&lt;/summary&gt;
+  &lt;p&gt;Escríbenos y te ayudaremos a modificarlo.&lt;/p&gt;
+&lt;/details&gt;
+
+&lt;details open&gt;
+  &lt;summary&gt;Sección abierta inicialmente&lt;/summary&gt;
+  &lt;p&gt;Este contenido comienza visible.&lt;/p&gt;
+&lt;/details&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="html formulario checkbox casilla aceptar radio select desplegable opciones">
+          <span class="reference-tag">HTML · OPCIONES DE FORMULARIO</span>
+          <h3>Casillas y menú desplegable</h3>
+          <p>En casillas independientes se puede marcar más de una opción. En un desplegable, cada <code>option</code> es una alternativa.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;fieldset&gt;
+  &lt;legend&gt;¿Qué temas te interesan?&lt;/legend&gt;
+  &lt;label&gt;
+    &lt;input type="checkbox" name="tema" value="html"&gt;
+    HTML
+  &lt;/label&gt;
+  &lt;label&gt;
+    &lt;input type="checkbox" name="tema" value="css"&gt;
+    CSS
+  &lt;/label&gt;
+&lt;/fieldset&gt;
+
+&lt;label for="nivel"&gt;Nivel&lt;/label&gt;
+&lt;select id="nivel" name="nivel"&gt;
+  &lt;option value=""&gt;Elige una opción&lt;/option&gt;
+  &lt;option value="inicial"&gt;Inicial&lt;/option&gt;
+  &lt;option value="avanzado"&gt;Avanzado&lt;/option&gt;
+&lt;/select&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="html video controles subtitulos poster audio multimedia">
+          <span class="reference-tag">HTML · VÍDEO</span>
+          <h3>Insertar un vídeo con controles</h3>
+          <p>Incluye subtítulos si el vídeo contiene diálogo. Cambia las rutas por archivos que existan en tu proyecto.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;video controls width="640"
+       poster="imagenes/portada.jpg"&gt;
+  &lt;source src="videos/demo.mp4"
+          type="video/mp4"&gt;
+  &lt;track src="subtitulos/es.vtt"
+         kind="subtitles"
+         srclang="es"
+         label="Español"&gt;
+  Tu navegador no puede reproducir este vídeo.
+&lt;/video&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="css tabla estilo bordes filas hover thead th td">
+          <span class="reference-tag">CSS · ESTILO DE TABLA</span>
+          <h3>Dar formato a filas y encabezados</h3>
+          <p>Aplica la clase <code>tabla</code> a tu elemento <code>&lt;table&gt;</code>. El contenedor adaptable de la otra plantilla puede rodearla.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>CSS</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.tabla th,
+.tabla td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #ccc;
+}
+
+.tabla thead {
+  background: #24352b;
+  color: white;
+}
+
+.tabla tbody tr:nth-child(even) {
+  background: #f2f2f2;
+}
+
+.tabla tbody tr:hover {
+  background: #e5eddc;
+}</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="css menu navegacion flexbox horizontal gap enlaces nav ul">
+          <span class="reference-tag">CSS · MENÚ HORIZONTAL</span>
+          <h3>Colocar enlaces en una fila</h3>
+          <p>Quita los puntos de la lista, usa Flexbox y permite que los enlaces salten a otra línea en pantallas estrechas.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>CSS</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>.menu ul {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+}
+
+.menu a {
+  display: block;
+  padding: 0.5rem;
+  color: #24352b;
+  text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+  text-decoration: underline;
+}</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="css dos columnas flexbox responsive diseño movil media query">
+          <span class="reference-tag">CSS · DOS COLUMNAS</span>
+          <h3>Dos columnas que se apilan en móvil</h3>
+          <p>Usa Flexbox en pantallas amplias y cambia a una columna cuando el espacio sea reducido.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>CSS</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>.columnas {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.columnas &gt; * {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 650px) {
+  .columnas {
+    flex-direction: column;
+  }
+}</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="css boton hover foco accesibilidad focus-visible transicion cursor">
+          <span class="reference-tag">CSS · BOTÓN</span>
+          <h3>Botón con estados hover y teclado</h3>
+          <p><code>:hover</code> es para el puntero; <code>:focus-visible</code> muestra claramente el foco al navegar con teclado.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>CSS</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>.boton {
+  padding: 0.7rem 1rem;
+  border: 0;
+  border-radius: 0.4rem;
+  color: white;
+  background: #315b43;
+  font: inherit;
+  cursor: pointer;
+  transition: background 160ms ease;
+}
+
+.boton:hover {
+  background: #244332;
+}
+
+.boton:focus-visible {
+  outline: 3px solid #e1b84b;
+  outline-offset: 3px;
+}</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="css formulario estilos input textarea select label foco focus">
+          <span class="reference-tag">CSS · CAMPOS DE FORMULARIO</span>
+          <h3>Hacer más legibles los campos</h3>
+          <p>Los controles heredan la tipografía y muestran un borde visible al recibir el foco.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>CSS</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>form {
+  max-width: 34rem;
+}
+
+label {
+  display: block;
+  margin: 0.8rem 0 0.25rem;
+  font-weight: 700;
+}
+
+input:not([type="checkbox"]):not([type="radio"]),
+textarea,
+select {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #777;
+  border-radius: 0.3rem;
+  font: inherit;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 3px solid #9bbd8c;
+}</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="css imagen responsive adaptable max-width height object-fit">
+          <span class="reference-tag">CSS · IMAGEN RESPONSIVE</span>
+          <h3>Ajustar una imagen a su contenedor</h3>
+          <p>La imagen no superará el ancho disponible y conservará sus proporciones originales.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>CSS</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>.imagen-adaptable {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="css float flotante texto rodear imagen clear clearfix">
+          <span class="reference-tag">CSS · IMAGEN FLOTANTE</span>
+          <h3>Hacer que el texto rodee una imagen</h3>
+          <p><code>float</code> sirve para envolver una imagen con texto. Para crear columnas de página, usa Grid o Flexbox.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>CSS + HTML</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;style&gt;
+.foto-articulo {
+  width: min(40%, 220px);
+  margin: 0 1rem 0.75rem 0;
+  float: left;
+}
+
+.fin-flotado {
+  clear: both;
+}
+&lt;/style&gt;
+
+&lt;img class="foto-articulo"
+     src="imagenes/foto.jpg"
+     alt="Descripción de la fotografía"&gt;
+&lt;p&gt;El texto aparece alrededor de la imagen...&lt;/p&gt;
+&lt;div class="fin-flotado"&gt;&lt;/div&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="css menu fijo sticky pegajoso position top cabecera">
+          <span class="reference-tag">CSS · MENÚ ADHESIVO</span>
+          <h3>Mantener una barra visible al desplazarse</h3>
+          <p><code>position: sticky</code> mantiene el elemento dentro de su contenedor. Ponlo antes del contenido que debe acompañar.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>CSS</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>.barra-superior {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 1rem;
+  background: white;
+  border-bottom: 1px solid #ccc;
+}</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="css ocultar visualmente accesibilidad lectores pantalla visually hidden">
+          <span class="reference-tag">CSS · ACCESIBILIDAD</span>
+          <h3>Ocultar visualmente sin ocultar a lectores de pantalla</h3>
+          <p>Úsalo para etiquetas o texto de apoyo que debe seguir disponible para tecnologías de asistencia.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>CSS</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>.solo-lectores {
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  position: absolute;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="javascript mostrar ocultar toggle boton hidden aria-expanded detalles">
+          <span class="reference-tag">JAVASCRIPT · MOSTRAR Y OCULTAR</span>
+          <h3>Desplegar contenido con un botón</h3>
+          <p>El atributo <code>hidden</code> controla la visibilidad y <code>aria-expanded</code> informa del estado a tecnologías de asistencia.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML + JAVASCRIPT</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;button id="boton-detalles"
+        type="button"
+        aria-expanded="false"&gt;
+  Mostrar detalles
+&lt;/button&gt;
+&lt;div id="detalles" hidden&gt;
+  Información que se puede desplegar.
+&lt;/div&gt;
+
+&lt;script&gt;
+const boton = document.querySelector("#boton-detalles");
+const detalles = document.querySelector("#detalles");
+
+boton.addEventListener("click", () =&gt; {
+  const mostrar = detalles.hidden;
+  detalles.hidden = !mostrar;
+  boton.setAttribute("aria-expanded", String(mostrar));
+  boton.textContent = mostrar
+    ? "Ocultar detalles"
+    : "Mostrar detalles";
+});
+&lt;/script&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="javascript agregar añadir elementos lista formulario createElement textContent">
+          <span class="reference-tag">JAVASCRIPT · AÑADIR ELEMENTOS</span>
+          <h3>Añadir texto a una lista</h3>
+          <p>Crea elementos con <code>createElement</code> y usa <code>textContent</code> para tratar la entrada como texto, no como HTML.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML + JAVASCRIPT</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;form id="form-tarea"&gt;
+  &lt;label for="nueva-tarea"&gt;Nueva tarea&lt;/label&gt;
+  &lt;input id="nueva-tarea" required&gt;
+  &lt;button type="submit"&gt;Añadir&lt;/button&gt;
+&lt;/form&gt;
+&lt;ul id="lista-tareas"&gt;&lt;/ul&gt;
+
+&lt;script&gt;
+const formulario = document.querySelector("#form-tarea");
+const campo = document.querySelector("#nueva-tarea");
+const lista = document.querySelector("#lista-tareas");
+
+formulario.addEventListener("submit", (evento) =&gt; {
+  evento.preventDefault();
+  const texto = campo.value.trim();
+  if (!texto) return;
+
+  const elemento = document.createElement("li");
+  elemento.textContent = texto;
+  lista.append(elemento);
+  formulario.reset();
+  campo.focus();
+});
+&lt;/script&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="javascript buscar filtrar lista input search includes">
+          <span class="reference-tag">JAVASCRIPT · FILTRAR UNA LISTA</span>
+          <h3>Buscar elementos mientras escribes</h3>
+          <p>El ejemplo oculta las opciones que no contienen el texto escrito y no distingue entre mayúsculas y minúsculas.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML + JAVASCRIPT</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;label for="buscar-fruta"&gt;Buscar fruta&lt;/label&gt;
+&lt;input id="buscar-fruta" type="search"&gt;
+&lt;ul id="frutas"&gt;
+  &lt;li&gt;Manzana&lt;/li&gt;
+  &lt;li&gt;Pera&lt;/li&gt;
+  &lt;li&gt;Plátano&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;script&gt;
+const busqueda = document.querySelector("#buscar-fruta");
+const elementos = document.querySelectorAll("#frutas li");
+
+busqueda.addEventListener("input", () =&gt; {
+  const texto = busqueda.value.trim().toLocaleLowerCase();
+  elementos.forEach((elemento) =&gt; {
+    elemento.hidden = !elemento.textContent
+      .toLocaleLowerCase()
+      .includes(texto);
+  });
+});
+&lt;/script&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="javascript formulario enviar submit preventDefault mensaje confirmacion">
+          <span class="reference-tag">JAVASCRIPT · CONFIRMAR FORMULARIO</span>
+          <h3>Mostrar un aviso al enviar un formulario</h3>
+          <p>Esto solo muestra una confirmación en la página: para enviar datos de verdad necesitas conectarlo a un servidor o servicio.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML + JAVASCRIPT</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;form id="form-contacto"&gt;
+  &lt;label for="email-contacto"&gt;Correo&lt;/label&gt;
+  &lt;input id="email-contacto"
+         type="email" required&gt;
+  &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;
+&lt;p id="respuesta" role="status"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+const formulario = document.querySelector("#form-contacto");
+const respuesta = document.querySelector("#respuesta");
+
+formulario.addEventListener("submit", (evento) =&gt; {
+  evento.preventDefault();
+  respuesta.textContent = "Formulario listo para enviar.";
+  formulario.reset();
+});
+&lt;/script&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="javascript dialog modal ventana emergente abrir cerrar showModal">
+          <span class="reference-tag">JAVASCRIPT · VENTANA MODAL</span>
+          <h3>Abrir y cerrar un cuadro de diálogo</h3>
+          <p><code>&lt;dialog&gt;</code> ofrece controles de teclado nativos; <code>showModal()</code> lo abre como ventana modal.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML + JAVASCRIPT</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;button id="abrir-dialogo" type="button"&gt;
+  Ver información
+&lt;/button&gt;
+
+&lt;dialog id="dialogo"&gt;
+  &lt;h2&gt;Información&lt;/h2&gt;
+  &lt;p&gt;Este cuadro se puede cerrar.&lt;/p&gt;
+  &lt;button id="cerrar-dialogo" type="button"&gt;
+    Cerrar
+  &lt;/button&gt;
+&lt;/dialog&gt;
+
+&lt;script&gt;
+const dialogo = document.querySelector("#dialogo");
+document.querySelector("#abrir-dialogo")
+  .addEventListener("click", () =&gt; dialogo.showModal());
+document.querySelector("#cerrar-dialogo")
+  .addEventListener("click", () =&gt; dialogo.close());
+&lt;/script&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="javascript caracteres contador limite textarea maxlength output">
+          <span class="reference-tag">JAVASCRIPT · CONTAR CARACTERES</span>
+          <h3>Mostrar cuántos caracteres se han escrito</h3>
+          <p><code>maxlength</code> limita la entrada y el evento <code>input</code> actualiza el contador en tiempo real.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML + JAVASCRIPT</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;label for="comentario"&gt;Comentario&lt;/label&gt;
+&lt;textarea id="comentario" maxlength="200"&gt;&lt;/textarea&gt;
+&lt;p id="cuenta-caracteres" aria-live="polite"&gt;
+  0 / 200 caracteres
+&lt;/p&gt;
+
+&lt;script&gt;
+const comentario = document.querySelector("#comentario");
+const cuenta = document.querySelector("#cuenta-caracteres");
+const limite = comentario.maxLength;
+
+comentario.addEventListener("input", () =&gt; {
+  cuenta.textContent =
+    `${comentario.value.length} / ${limite} caracteres`;
+});
+&lt;/script&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="javascript fecha año actual footer copyright dinamico">
+          <span class="reference-tag">JAVASCRIPT · AÑO AUTOMÁTICO</span>
+          <h3>Actualizar el año del pie de página</h3>
+          <p>El año se obtiene del reloj del dispositivo y se actualiza al cargar la página.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML + JAVASCRIPT</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;p&gt;© &lt;span id="anio"&gt;&lt;/span&gt; Mi sitio&lt;/p&gt;
+
+&lt;script&gt;
+document.querySelector("#anio").textContent =
+  new Date().getFullYear();
+&lt;/script&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="javascript fetch api datos asincrono error cargar servidor">
+          <span class="reference-tag">JAVASCRIPT · CARGAR DATOS</span>
+          <h3>Leer datos de una API</h3>
+          <p>Sustituye la URL por una API real. La respuesta debe permitir peticiones desde tu sitio (CORS); se muestran errores si falla la petición.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML + JAVASCRIPT</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;p id="estado" role="status"&gt;Cargando...&lt;/p&gt;
+
+&lt;script&gt;
+const estado = document.querySelector("#estado");
+
+async function cargarDatos() {
+  try {
+    const respuesta = await fetch(
+      "https://api.ejemplo.com/datos"
+    );
+    if (!respuesta.ok) {
+      throw new Error(`Error HTTP: ${respuesta.status}`);
+    }
+
+    const datos = await respuesta.json();
+    estado.textContent = JSON.stringify(datos);
+  } catch (error) {
+    estado.textContent = `No se pudieron cargar los datos: ${error.message}`;
+  }
+}
+
+cargarDatos();
+&lt;/script&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+
+        <article class="reference-card" data-search="css html volver arriba enlace fijo top posicion boton">
+          <span class="reference-tag">HTML + CSS · VOLVER ARRIBA</span>
+          <h3>Enlace flotante para subir al inicio</h3>
+          <p>Pon <code>id="inicio"</code> en el elemento superior. El enlace queda fijo en una esquina y funciona sin JavaScript.</p>
+          <div class="quick-code">
+            <div class="quick-code-toolbar"><span>HTML + CSS</span><button class="copy-code" type="button">Copiar código</button></div>
+            <pre><code>&lt;body id="inicio"&gt;
+  &lt;!-- Contenido de la página --&gt;
+
+  &lt;a class="volver-arriba" href="#inicio"&gt;
+    ↑ Volver arriba
+  &lt;/a&gt;
+&lt;/body&gt;
+
+&lt;style&gt;
+.volver-arriba {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  padding: 0.7rem 1rem;
+  color: white;
+  background: #24352b;
+  border-radius: 0.4rem;
+  text-decoration: none;
+}
+
+.volver-arriba:focus-visible {
+  outline: 3px solid #e1b84b;
+  outline-offset: 3px;
+}
+&lt;/style&gt;</code></pre>
+            <p class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+      </div>
+      <p class="no-results" id="no-results" hidden>No hay plantillas relacionadas. Prueba con otra búsqueda o borra el texto.</p>
+    </section>
+  </main>
+  <footer class="reference-footer">
+    <p>Chuleta web: copia las plantillas, adáptalas y pruébalas en tu proyecto.</p>
+    <a href="#top">Volver arriba ↑</a>
+  </footer>
+</body>
+</html>

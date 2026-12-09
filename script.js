@@ -125,3 +125,44 @@ if (referenceSearch) {
     });
   });
 }
+
+const copyUsingTextArea = (text) => {
+  const temporaryInput = document.createElement('textarea');
+  temporaryInput.value = text;
+  temporaryInput.setAttribute('readonly', '');
+  temporaryInput.style.position = 'fixed';
+  temporaryInput.style.opacity = '0';
+  document.body.append(temporaryInput);
+
+  try {
+    temporaryInput.select();
+    return document.execCommand('copy');
+  } finally {
+    temporaryInput.remove();
+  }
+};
+
+document.querySelectorAll('.copy-code').forEach((button) => {
+  button.addEventListener('click', async () => {
+    const card = button.closest('.reference-card');
+    const code = card?.querySelector('pre code');
+    const feedback = card?.querySelector('.copy-feedback');
+    if (!code || !feedback) return;
+
+    try {
+      if (navigator.clipboard?.writeText) {
+        try {
+          await navigator.clipboard.writeText(code.textContent);
+        } catch (error) {
+          if (!document.execCommand || !copyUsingTextArea(code.textContent)) throw error;
+        }
+      } else if (!document.execCommand || !copyUsingTextArea(code.textContent)) {
+        throw new Error('El navegador no pudo copiar el código.');
+      }
+      feedback.textContent = 'Código copiado.';
+    } catch (error) {
+      console.error('No se pudo copiar el código.', error);
+      feedback.textContent = 'No se pudo copiar. Selecciona el código para copiarlo manualmente.';
+    }
+  });
+});

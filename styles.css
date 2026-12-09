@@ -247,6 +247,7 @@ tbody td { color: #c0c2b5; }
 .reference-section-heading h2 em { color: #c3b17e; font-style: normal; }
 .search-status { margin: 0 0 4px; color: var(--muted); font-size: 11px; }
 .reference-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.reference-appearance-heading { grid-column: 1 / -1; margin: 20px 0 0; padding-top: 20px; border-top: 1px solid var(--line); }
 .reference-card { min-width: 0; padding: 22px; background: var(--white); border: 1px solid var(--line); border-top: 2px solid #b7a06c; }
 .reference-tag { display: block; margin-bottom: 9px; color: #c3b17e; font-size: 9px; font-weight: 700; letter-spacing: .13em; }
 .reference-card h3 { margin: 0 0 8px; font-family: var(--display); font-size: 27px; line-height: 1; }
@@ -254,6 +255,15 @@ tbody td { color: #c0c2b5; }
 .reference-card p code { color: var(--lime); font-family: Consolas, "Courier New", monospace; }
 .reference-card pre { max-width: 100%; margin: 0; padding: 15px; overflow-x: auto; color: #eeeadd; background: #11130f; border: 1px solid var(--line); font: 11px/1.65 Consolas, "Courier New", monospace; tab-size: 2; }
 .reference-card pre code { font: inherit; }
+.reference-example-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.reference-example-links a { color: var(--lime); font-size: 11px; font-weight: 600; text-underline-offset: 4px; }
+.reference-example-links a:hover, .reference-example-links a:focus-visible { color: white; }
+.quick-code-toolbar { margin-bottom: 8px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.quick-code-toolbar span { color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: .12em; }
+.copy-code { min-height: 34px; padding: 0 12px; border: 1px solid var(--line); color: var(--lime); background: transparent; font: inherit; font-size: 10px; font-weight: 700; cursor: pointer; }
+.copy-code:hover { border-color: var(--lime); background: rgba(225, 203, 139, .08); }
+.copy-feedback { margin: 7px 0 0 !important; color: var(--lime) !important; font-size: 10px !important; }
+.copy-feedback:empty { display: none; }
 .tag-catalog { margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 16px; }
 .tag-catalog div { min-width: 0; padding-top: 7px; border-top: 1px solid var(--line); }
 .tag-catalog dt { margin-bottom: 3px; color: var(--lime); font-size: 10px; font-weight: 700; }
